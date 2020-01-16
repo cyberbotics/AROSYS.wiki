@@ -1,13 +1,15 @@
+Welcome to this section which presents the steps to install the [Webots simulator](https://cyberbotics.com/) and how to clone the [repository from Github](https://github.com/DavidMansolino/RobMoSys.git).
 
-**Step 3:** Launch the VMi
+## 1. Launch the Virtual Machine image
+* Double-click on the Virtual Machine image (VMi) in Virtual Box software to start it.
 * Close the internet page.
 * (Facultative) Change the keyboard entry settings using the icon `DE` on the top right of the Ubuntu desktop.
-* Launch `SmartMDSD Toolchain v3.10`.
+* Launch `SmartMDSD Toolchain v3.12`.
 * Check the box _Use this as the default and do not ask again_, then click on `Launch` button.
 * Normally with this VMi you have nothing more to do. Before you should have to import some repository (see [reference 3](https://wiki.servicerobotik-ulm.de/tutorials:vm-welcome)).
-* Close `SmartMDSD Toolchain v3.10`.
+* Close `SmartMDSD Toolchain v3.12`.
 
-## 3. Install Webots software
+## 2. Install Webots software
 **Step 1:** Install
 * Open internet, go on the [Webots website](https://cyberbotics.com/#download) and download the latest version.
 * Extract the archive (right-click and `Extract here` or use `tar -xvjf file.tar.b2z`)
@@ -21,9 +23,11 @@
 * It is possible that you get a warning message about your graphical configuration.
 * In menu `Tools`, under `Preferences`, you can change some parameters such as the _OpenGL_ ones for the graphics. Another one useful is the _Startup mode_ under the _General_ tab, to define the behavior of [Webots](https://cyberbotics.com/) when opening a world.
 * You can follow the _Webots Guided Tour_ to discover [Webots](https://cyberbotics.com/) features trough examples.
-* Close [Webots](https://cyberbotics.com/) software.
+* You can close [Webots](https://cyberbotics.com/) software.
 
 
-## 4. Clone the repository
+## 3. Clone the repository
 * Return in the terminal and go in the `repos` folder of Smartsoft: `cd /home/smartsoft/SOFTWARE/smartsoft/repos/`
-* Clone the repository: `git clone https://github.com/DavidMansolino/ComponentWebotsSimulator.git`
+* Clone the repository: `git clone https://github.com/DavidMansolino/RobMoSys.git`
+
+The installation of Webots and the copy of the repository are complete.
