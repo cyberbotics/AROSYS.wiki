@@ -1,4 +1,4 @@
-Welcome to this section which presents the steps to install the Virtual Box software and how to import the [SmartsoftMDSD Toolchain (v3.12)](https://wiki.servicerobotik-ulm.de/smartmdsd-toolchain:start) software.
+Welcome to this section which presents the steps to install the Virtual Box software and how to import the [SmartsoftMDSD Toolchain (v3.12)](https://wiki.servicerobotik-ulm.de/smartmdsd-toolchain:start) image.
 
 ## 1. Install Virtual Box software
 
