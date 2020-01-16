@@ -54,7 +54,7 @@ Welcome to this section which presents the steps to import components/system in 
 **Step 2:** Deploy the system
 * Make a right-click system that you want to deploy and select `Deployment Action`.
 * A new popup window called `Deployment` will appear within you have to choose `Yes`.
-* On the new popup window (fuschia background), select `menu-start` with the keyboard arrows and validate with `Enter`.
+* On the new popup window (fuschia background) called `Global Scenario Control`, select `menu-start` with the keyboard arrows and validate with `Enter`.
 * [Webots](https://cyberbotics.com/) will open and the simulation of the system will start.
 * When you have finished, switch back to the window with fuschia background and select `menu-stop`. It will disappear to close all the other windows. When it appears again, select `quit` and you will be allowed to close the last windows.
 
