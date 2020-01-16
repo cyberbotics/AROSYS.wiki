@@ -33,7 +33,7 @@ Welcome to this section which presents the steps to import components/system in 
   * Restart the Virtual Machine image to apply the modification.
 *** 
 
-## 3. Deploy the example
+## 3. Deploy the system
 
 **Step 1:** Generate the code and build the components
 * Open `SmartMDSD Toolchain v3.12`.
