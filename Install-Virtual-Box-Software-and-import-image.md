@@ -40,8 +40,8 @@ On this [website](https://web2.servicerobotik-ulm.de/files/virtual-machine/?C=M;
 * In tab `Display` under `Screen`, move the cursor of `Video Memory` completely on the right.
 * Validate the changes by clicking on `OK` button.
 
-***
-/!\ ADD A SENTENCE TO INCREASE THE DATA VOLUME BY 2 /!\
-*** 
+**Step 3:** Increase the Virtual Disk Size [optional]
+* In VirtualBox select `File => Virtual Media Manager`
+* Select the `...-SmartMDSD_Toolchain_...` hard disk and increase its size to 40GB.
 
 The settings are complete. Double-click on the VMi to start it.
