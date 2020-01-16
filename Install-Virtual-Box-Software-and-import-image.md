@@ -1,4 +1,3 @@
-# Installation procedure
 Welcome to this section which presents the steps to install the Virtual Box software and how to import the [SmartsoftMDSD Toolchain (v3.12)](https://wiki.servicerobotik-ulm.de/smartmdsd-toolchain:start) software.
 
 ## 1. Install Virtual Box software
@@ -35,16 +34,14 @@ On this [website](https://web2.servicerobotik-ulm.de/files/virtual-machine/?C=M;
 * The virtual machine image (shortened VMi) is imported. 
 
 **Step 2:** Configuration
-
-***
-/!\ ADD A SENTENCE TO INCREASE THE DATA VOLUME BY 2 /!\
-*** 
-
 * Select the VMi created in the Virtual Box software and click on `Settings`
 * In tab `System` under `Motherboard`, move the cursor of `Base Memory` on the right to be just before the warning message _Invalid settings detected_ in the bottom part of the windows.
 * In tab `System` under `Processor`, move the cursor of `Processor(s)` on the right to be just before the warning message _Invalid settings detected_ in the bottom part of the windows.
 * In tab `Display` under `Screen`, move the cursor of `Video Memory` completely on the right.
 * Validate the changes by clicking on `OK` button.
-* Double-click on the VMi to start it.
 
+***
+/!\ ADD A SENTENCE TO INCREASE THE DATA VOLUME BY 2 /!\
+*** 
 
+The settings are complete. Double-click on the VMi to start it.
