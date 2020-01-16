@@ -1,4 +1,4 @@
-# Wiki to install and used SmartMDSD Toolchain v3.10 with the Webots simulator
+# Wiki to install and use SmartMDSD Toolchain v3.12 with the Webots simulator
 
 Welcome to this wiki which presents an example of how to use the [SmartsoftMDSD Toolchain (v3.12)](https://wiki.servicerobotik-ulm.de/smartmdsd-toolchain:start) software with the [Webots simulator](https://cyberbotics.com/). 
 
