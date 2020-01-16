@@ -1,2 +1,0 @@
-# Installation procedure
-Welcome to this section which presents an example of how to use the [SmartsoftMDSD Toolchain (v3.10)](https://wiki.servicerobotik-ulm.de/smartmdsd-toolchain:start) software with the [Webots simulator](https://cyberbotics.com/).
