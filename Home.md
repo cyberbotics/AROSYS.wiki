@@ -4,7 +4,7 @@ Welcome to this wiki which presents an example of how to use the [SmartsoftMDSD 
 
 The steps to achieved this will be detailed according to the following plan:
 1. [Install Virtual Box Software and import image](https://github.com/DavidMansolino/RobMoSys/wiki/Install-Virtual-Box-Software-and-import-image)
-2. [Install Webots and clone repository](https://github.com/DavidMansolino/RobMoSys/wiki/Install-Webots-and-clone-repository)
+2. [Install Webots and clone repository](Install-Webots-and-clone-repository)
 3. [Usage of SmartsoftMDSD Toolchain](https://github.com/DavidMansolino/RobMoSys/wiki/Usage-of-SmartsoftMDSD-Toolchain)
 
 If you wish to contribute to the development of a new component that can be used with the [Webots simulator](https://cyberbotics.com/), you can follow the [guideline for creating a new component](https://github.com/DavidMansolino/RobMoSys/wiki/Guideline-to-create-new-component).
