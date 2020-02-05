@@ -6,7 +6,7 @@ It is important to be consistent with the name used for new components. It shoul
 
 ## For Systems
 If you want to replace the simulator in your system by Webots simulator, please start at XXXX. Otherwise, the following instructions will explain how to create from scratch a system using Webots components to reproduce the `SystemLaserObstacleAvoidP3dxPlayerStageSimulator` which is presented in the following figure.
-
+![Reference system for the tutorial](images/ReferenceSystem.png)
 
 ***
 
