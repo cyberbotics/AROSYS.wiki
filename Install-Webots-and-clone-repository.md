@@ -11,7 +11,7 @@ Welcome to this section which presents the steps to install the [Webots simulato
 
 ## 2. Install Webots software
 **Step 1:** Install
-* Open internet, go on the [Webots website](https://cyberbotics.com/#download) and download the latest version.
+* Open internet, go on the [Webots website](https://cyberbotics.com/#download) and download the latest Linux archive version. 
 * Extract the archive (right-click and `Extract here` or use `tar -xvjf file.tar.b2z`)
 * Move the `webots` folder into `/home/smartsoft/SOFTWARE/`
 * Delete the archive to save space of the VMi.
