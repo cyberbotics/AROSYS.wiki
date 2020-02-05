@@ -5,7 +5,8 @@ It is important to be consistent with the name used for new components. It shoul
 
 
 ## For Systems
-If you want to replace the simulator in your system by Webots simulator, please start at XXXX. Otherwise, the following instructions will explain how to create from scratch a system using Webots components to reproduce the `SystemLaserObstacleAvoidP3dxPlayerStageSimulator`.
+If you want to replace the simulator in your system by Webots simulator, please start at XXXX. Otherwise, the following instructions will explain how to create from scratch a system using Webots components to reproduce the `SystemLaserObstacleAvoidP3dxPlayerStageSimulator` which is presented in the following figure.
+
 
 ***
 
@@ -41,8 +42,7 @@ Continue with the middle tab. This file is accessible from the _Project explorer
 * Click on `Connection` and relies components together with respect to the service used. The results is shown in the next figure.
 * Save the file.
 
-**INSERT IMAGE**
-
+![Component architecture result](images/CompArchitecture.png)
 
 **Deployment**
 
@@ -56,10 +56,11 @@ Continue with the last tab. This file is accessible from the _Project explorer_ 
 * Click on `Deployment` and relies each component to the `PC1` box. Do the same for the `NamingService`. The results is shown in the next figure.
 * Save the file.
 
-**INSERT IMAGE**
+![Deployment result](images/Deployment.png)
+
+*** 
 
 **Step 3:** Generate the code and configure Webots parameters
-
 
 CompWebots
 CompRobot
