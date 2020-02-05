@@ -31,3 +31,5 @@ Welcome to this section which presents the steps to install the [Webots simulato
 * Clone the repository: `git clone https://github.com/DavidMansolino/AROSYS.git`
 
 The installation of Webots and the copy of the repository are complete.
+
+**Next step:** [Usage of SmartsoftMDSD Toolchain](https://github.com/DavidMansolino/AROSYS/wiki/Usage-of-SmartsoftMDSD-Toolchain)
