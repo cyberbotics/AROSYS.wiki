@@ -28,6 +28,6 @@ Welcome to this section which presents the steps to install the [Webots simulato
 
 ## 3. Clone the repository
 * Return in the terminal and go in the `repos` folder of Smartsoft: `cd /home/smartsoft/SOFTWARE/smartsoft/repos/`
-* Clone the repository: `git clone https://github.com/DavidMansolino/RobMoSys.git`
+* Clone the repository: `git clone https://github.com/DavidMansolino/AROSYS.git`
 
 The installation of Webots and the copy of the repository are complete.
