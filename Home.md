@@ -10,6 +10,6 @@ The steps to achieved this will be detailed according to the following plan:
 If you wish to contribute to the development of a new component that can be used with the [Webots simulator](https://cyberbotics.com/), you can follow the [guideline for creating a new component](Guideline-to-create-new-component).
 
 ***
-This tutorial is based on the informations found in the wiki of the [Service Robotics Research Center (SRRC)](http://www.servicerobotik-ulm.de/drupal/) at Ulm University of Applied Sciences ([ref. 1](https://wiki.servicerobotik-ulm.de/tutorials:launching-vm-and-toolchain:start), 
+These tutorials are based on the information found in the wiki of the [Service Robotics Research Center (SRRC)](http://www.servicerobotik-ulm.de/drupal/) at Ulm University of Applied Sciences ([ref. 1](https://wiki.servicerobotik-ulm.de/tutorials:launching-vm-and-toolchain:start), 
 [ref. 2](https://wiki.servicerobotik-ulm.de/virtual-machine) and 
 [ref. 3](https://wiki.servicerobotik-ulm.de/tutorials:vm-welcome)).
