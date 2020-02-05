@@ -42,7 +42,7 @@ Continue with the middle tab. This file is accessible from the _Project explorer
 * Click on `Connection` and relies components together with respect to the service used. The results is shown in the next figure.
 * Save the file.
 
-![Component architecture result](images/CompArchitecture)
+![Component architecture result](images/CompArchitecture.png)
 
 **Deployment**
 
@@ -56,7 +56,7 @@ Continue with the last tab. This file is accessible from the _Project explorer_ 
 * Click on `Deployment` and relies each component to the `PC1` box. Do the same for the `NamingService`. The results is shown in the next figure.
 * Save the file.
 
-![Deployment result](images/Deployment)
+![Deployment result](images/Deployment.png)
 
 *** 
 
