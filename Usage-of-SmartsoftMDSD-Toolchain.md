@@ -62,6 +62,8 @@ Welcome to this section which presents the steps to import components/system in 
 ## Congratulations!
 You just finished the tutorial to use `SmartMDSD Toolchain v3.12` with the [Webots Simulator](https://cyberbotics.com/) simulator. You can now used others worlds with others robots and others controllers.
 
+
+For tutorials on how to create [Webots](https://cyberbotics.com/) component, please refer to the [Guideline to create new Webots component](https://github.com/DavidMansolino/AROSYS/wiki/Guideline-to-create-new-Webots-component).
+
 For tutorials on how to create SmartMDSD component, system and more, please refer to the [technical Wiki](https://wiki.servicerobotik-ulm.de/tutorials:start) of [Service Robotics](http://www.servicerobotik-ulm.de/wpr/) from [Ulm University of Applied Sciences](https://studium.hs-ulm.de/en/Pages/Incomings.aspx). 
 
-For tutorials on how to create Webots component, please refer to the [Guideline to create new Webots component](https://github.com/DavidMansolino/AROSYS/wiki/Guideline-to-create-new-Webots-component).
