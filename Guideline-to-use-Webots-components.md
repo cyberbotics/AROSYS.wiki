@@ -25,24 +25,41 @@ This step is carried out just like any other system.
 
 **TargetPlatform**
 
-Start with tab the most on the right. This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the third file icon called `SystemWebotsLaserObstacleAvoidP3dx.target`. Double-click on the file to edit the TargetPlatform. Use the _Palette_ on the right (if not visible, there is a small triangle (pointing on the left) to open it in the top right corner of this window).
-  * Click on `TargetPlatform` and drag it into the window. One box `PC1` and one box `TargetMiddlewares` inside appears.
-  * Click on `NetworkInterface` and drag it into the `PC1` box.
-  * Save the file and close the tab. You will automatically switch on the next tab.
+Start with tab the most on the right. This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the third file icon called `SystemWebotsLaserObstacleAvoidP3dx.target`. Double-click on the file to edit the `TargetPlatform`. Use the _Palette_ on the right (if not visible, there is a small triangle (pointing on the left) to open it in the top right corner of this window).
+
+* Click on `TargetPlatform` and drag it into the window. One box `PC1` and one box `TargetMiddlewares` inside appears.
+* Click on `NetworkInterface` and drag it into the `PC1` box.
+* Save the file.
+
+
+**ComponentArchitecture**
+
+Continue with the middle tab. This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the second file icon called `SystemWebotsLaserObstacleAvoidP3dx.componentArch`. Double-click on the file to edit the `ComponentArchitecture`. Use the _Palette_ on the right (if not visible, there is a small triangle (pointing on the left) to open it in the top right corner of this window).
+
+* If you miss some components when creating the system, click on `ImportComponents` and drag it into the window. Then, check the components needed and click on `OK` button.
+* Click on `ComponentInstance` and drag it into the window. Select all the component that you need for your system. For the example, select all of them and then, arrange their position and shape.
+* Click on `Connection` and relies components together with respect to the service used. The results is shown in the next figure.
+* Save the file.
+
+**INSERT IMAGE**
 
 
 **Deployment**
-* Texte
-* Texte
-* Texte
-* Texte
-* Texte
-* ComponentArchitecture
-  * Texte
-  * Texte
-  * Texte
-  * Texte
-  * Texte
+
+Continue with the last tab. This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the second file icon called `SystemWebotsLaserObstacleAvoidP3dx.deployment`. Double-click on the file to edit the `Deployment`. Use the _Palette_ on the right (if not visible, there is a small triangle (pointing on the left) to open it in the top right corner of this window).
+
+* Click on `TargetPlatformReference` and drag it into the window. Select `Definition PC1` from the pop-up window and click on `Finish` button.
+* Click on `UploadDirectory` and drag it into the `PC1` box.
+* Click on `NetworkInterface` and drag it into the `PC1` box. Select `Network Interface eth1` from the pop-up window and click on `Finish` button.
+* Click on `ComponentArtefact` and drag it into the window. Select all the component that you include in the model of the previous tab. Arrange them around the `PC1` box.
+* Click on `NamingService` and drag it into the window. 
+* Click on `Deployment` and relies each component to the `PC1` box. Do the same for the `NamingService`. The results is shown in the next figure.
+* Save the file.
+
+**INSERT IMAGE**
+
+**Step 3:** Generate the code and configure Webots parameters
+
 
 CompWebots
 CompRobot
