@@ -5,13 +5,13 @@ It is important to be consistent with the name used for new components. It shoul
 
 
 ## For Systems
-If you want to replace the simulator in your system by Webots simulator, please start at XXXX. Otherwise, the following instructions will explain how to create from scratch a system using Webots components to reproduce the `SystemLaserObstacleAvoidP3dxPlayerStageSimulator` which is presented in the following figure.
+If you want to replace the simulator in your system by Webots simulator, please start at **step 3**. Otherwise, the following instructions will explain how to create from scratch a system using Webots components to reproduce the `SystemLaserObstacleAvoidP3dxPlayerStageSimulator` which is presented in the following figure.
 ![Reference system for the tutorial](images/ReferenceSystem.png)
 
 ***
 
 **Step 1:** Create a system
-This step is carried out just like any other system. 
+This step is carried out just like any other system.
 * Open `SmartMDSD Toolchain v3.12`.
 * On the top right, there is an white rectangle with the letter S inside. Click on it and the _Project explorer_ on the left will change.
 * Select `File`>`New`>`System Project (Tier 3)`.
@@ -52,18 +52,55 @@ Continue with the last tab. This file is accessible from the _Project explorer_ 
 * Click on `UploadDirectory` and drag it into the `PC1` box.
 * Click on `NetworkInterface` and drag it into the `PC1` box. Select `Network Interface eth1` from the pop-up window and click on `Finish` button.
 * Click on `ComponentArtefact` and drag it into the window. Select all the component that you include in the model of the previous tab. Arrange them around the `PC1` box.
-* Click on `NamingService` and drag it into the window. 
+* Click on `NamingService` and drag it into the window.
 * Click on `Deployment` and relies each component to the `PC1` box. Do the same for the `NamingService`. The results is shown in the next figure.
 * Save the file.
 
 ![Deployment result](images/Deployment.png)
 
-*** 
+***
 
 **Step 3:** Generate the code and configure Webots parameters
 
-CompWebots
-CompRobot
-Add system
-Fill data folder
-world with robot>lidar
+**Generate the code**
+
+* Search for the system that you want to deploy and select it.
+  * Make a right-click on it and select `Build Configurations > Clean All` and click on `OK` button.
+  * Make a right-click on it and select `Run Code-Generation`.
+  * Make a right-click on it and select `Build Configurations > Build Selected` and click on `OK` button.
+
+**Configure Webots parameters**
+
+After having generated the code, folders will have been created in `smartsoft>src`. There exists one for each component of the systems. They have the name of the component completed by `_data`. You have to configure the ones of Webots. The following explainations are specific for the example but are also generic.
+***
+CHOOSE THE BEST REPRESENTATION BELOW
+***
+* **`ComponentWebots_data`** is the folder which store the simulation [world file](https://cyberbotics.com/doc/reference/webots-world-files). It includes all the parameters for physics, lights, view as well as the objects, textures and robots used. You have some rules to follow :
+  * The world file have to be called `world.wbt` and has to be in the folder `worlds` such as `ComponentWebots_data/worlds/world.wbt`.
+  * Textures have to be in the folder `textures` such as `ComponentWebots_data/worlds/textures/grass.jpg`.
+  * You can place several worlds in the `worlds` folder but only the one called `world.wbt` will be used.
+
+* **ComponentsWebotsPioneer3DX_data** (or any robot) needs a file called `robotName.txt` with inside the string of the name field of the robot. For this example, if you look at the [Pioneer 3-DX PROTO](https://cyberbotics.com/doc/guide/pioneer-3dx#pioneer3dx-proto) from Webots, you will find the name `Pioneer 3-DX`. For the following instruction, this robot will be the primary robot.
+
+* `ComponentsWebotsLidar_data` (or any sensors) is a bit tricky. As for robot's component, it will need a file called `robotName.txt` with inside the string of the name field of the secondary robot. Secondary robot is a robot node inside the primary robot (as a children). In this secondary robot, the robot's name has to be changed to `Lidar`. Please look at the code 1 which shows the world file of a system without `ComponentsWebotsLidar` and code 2 with it.
+
+**CODE 1**  
+```
+  **Code 1**
+  dsada
+```
+**CODE 2**
+```
+  **Code 1**
+  dsada
+```
+
+***
+
+**Step 4:** Deploy the system
+
+* Make a right-click on the system that you want to deploy and select `Deployment Action`.
+* A new popup window called `Deployment` will appear within you have to choose `Yes`.
+* On the new popup window (fuschia background) called `Global Scenario Control`, select `menu-start` with the keyboard arrows and validate with `Enter`.
+* [Webots](https://cyberbotics.com/) will open and the simulation of the system will start.
+* When you have finished, switch back to the window with fuschia background and select `menu-stop`. It will disappear to close all the other windows. When it appears again, select `quit` and you will be allowed to close the last windows. If another console window is still open, close it as well.
