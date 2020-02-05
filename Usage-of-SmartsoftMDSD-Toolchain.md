@@ -1,4 +1,4 @@
-Welcome to this section which presents the steps to import components/system in the [SmartsoftMDSD Toolchain](https://wiki.servicerobotik-ulm.de/smartmdsd-toolchain:start) software and how to deploy a system. For tutorials on how to create component, system and more, please refer to the [technical Wiki](https://wiki.servicerobotik-ulm.de/tutorials:start) of [Service Robotics](http://www.servicerobotik-ulm.de/wpr/) from [Ulm University of Applied Sciences](https://studium.hs-ulm.de/en/Pages/Incomings.aspx) 
+Welcome to this section which presents the steps to import components/system in the [SmartsoftMDSD Toolchain](https://wiki.servicerobotik-ulm.de/smartmdsd-toolchain:start) software and how to deploy a system. For tutorials on how to create component, system and more, please refer to the [technical Wiki](https://wiki.servicerobotik-ulm.de/tutorials:start) of [Service Robotics](http://www.servicerobotik-ulm.de/wpr/) from [Ulm University of Applied Sciences](https://studium.hs-ulm.de/en/Pages/Incomings.aspx).
 
 
 ## 1. Import the components and system cloned
