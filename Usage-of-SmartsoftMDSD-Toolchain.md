@@ -14,7 +14,7 @@ Welcome to this section which presents the steps to import components/system in 
 * Click on `File`, then `Import`.
 * In the new pop-up windows, select `Existing Projects into Workspace` and click on `Next` button.
 * In `Select root directory`, click on `Browse`
-* Search for the folder `/home/smartsoft/SOFTWARE/smartsoft/repos/RobMoSys` and click on the `OK` button.
+* Search for the folder `/home/smartsoft/SOFTWARE/smartsoft/repos/AROSYS` and click on the `OK` button.
 * Verify that all the items will be added and click on the `Finish` button.
 * Wait again until the _C/C++ Indexer_ is finished. It should be faster than the first time.
 
