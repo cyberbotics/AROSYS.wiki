@@ -1,5 +1,7 @@
 Welcome to this section which presents the steps to install the [Webots simulator](https://cyberbotics.com/) and how to clone the [repository from Github](https://github.com/DavidMansolino/RobMoSys.git).
 
+**Previous step:** [Install Virtual Box Software and import image](https://github.com/DavidMansolino/AROSYS/wiki/Install-Virtual-Box-Software-and-import-image)
+
 ## 1. Launch the Virtual Machine image
 * Double-click on the Virtual Machine image (VMi) in Virtual Box software to start it.
 * Close the internet page.
