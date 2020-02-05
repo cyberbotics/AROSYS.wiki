@@ -45,3 +45,5 @@ On this [website](https://web2.servicerobotik-ulm.de/files/virtual-machine/?C=M;
 * Select the `...-SmartMDSD_Toolchain_...` hard disk and increase its size to 40GB.
 
 The settings are complete. Double-click on the VMi to start it.
+
+Next step : [Install Webots and clone repository](https://github.com/DavidMansolino/AROSYS/wiki/Install-Webots-and-clone-repository)
