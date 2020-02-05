@@ -58,8 +58,9 @@ Continue with the last tab. This file is accessible from the _Project explorer_ 
 
 ![Deployment result](images/Deployment)
 
-**Step 3:** Generate the code and configure Webots parameters
+*** 
 
+**Step 3:** Generate the code and configure Webots parameters
 
 CompWebots
 CompRobot
