@@ -1,4 +1,4 @@
-Welcome to this section which presents the steps to install the [Webots simulator](https://cyberbotics.com/) and how to clone the [repository from Github](https://github.com/DavidMansolino/RobMoSys.git).
+Welcome to this section which presents the steps to install the [Webots simulator](https://cyberbotics.com/) and how to clone the [AROSYS repository](https://github.com/DavidMansolino/AROSYS.git) from Github.
 
 **Previous step:** [Install Virtual Box Software and import image](https://github.com/DavidMansolino/AROSYS/wiki/Install-Virtual-Box-Software-and-import-image)
 
@@ -13,7 +13,7 @@ Welcome to this section which presents the steps to install the [Webots simulato
 
 ## 2. Install Webots software
 **Step 1:** Install
-* Open internet, go on the [Webots website](https://cyberbotics.com/#download) and download the latest Linux archive version. 
+* Open internet, go on the [Webots website](https://cyberbotics.com/#download) to download the latest Linux archive version.
 * Extract the archive (right-click and `Extract here` or use `tar -xvjf file.tar.b2z`)
 * Move the `webots` folder into `/home/smartsoft/SOFTWARE/`
 * Delete the archive to save space of the VMi.
@@ -23,8 +23,8 @@ Welcome to this section which presents the steps to install the [Webots simulato
 * Launch [Webots](https://cyberbotics.com/) software: `./webots`
 * Select your layout configuration between the three possibilities.
 * It is possible that you get a warning message about your graphical configuration.
-* In menu `Tools`, under `Preferences`, you can change some parameters such as the _OpenGL_ ones for the graphics. Another one useful is the _Startup mode_ under the _General_ tab, to define the behavior of [Webots](https://cyberbotics.com/) when opening a world.
-* You can follow the _Webots Guided Tour_ to discover [Webots](https://cyberbotics.com/) features trough examples.
+* In menu `Tools`, under `Preferences`, you can change some parameters such as the _OpenGL_ ones for the graphics. Another one useful is the _Startup mode_ under the _General_ tab, to define the behavior of [Webots simulator](https://cyberbotics.com/) when opening a world.
+* You can follow the _Webots Guided Tour_ to discover [Webots features](https://cyberbotics.com/#features) through examples.
 * You can close [Webots](https://cyberbotics.com/) software.
 
 
@@ -32,6 +32,6 @@ Welcome to this section which presents the steps to install the [Webots simulato
 * Return in the terminal and go in the `repos` folder of Smartsoft: `cd /home/smartsoft/SOFTWARE/smartsoft/repos/`
 * Clone the repository: `git clone https://github.com/DavidMansolino/AROSYS.git`
 
-The installation of Webots and the copy of the repository are complete.
+The installation of [Webots](https://cyberbotics.com/) and the copy of the [AROSYS repository](https://github.com/DavidMansolino/AROSYS.git) are complete.
 
 **Next step:** [Usage of SmartsoftMDSD Toolchain](https://github.com/DavidMansolino/AROSYS/wiki/Usage-of-SmartsoftMDSD-Toolchain)
