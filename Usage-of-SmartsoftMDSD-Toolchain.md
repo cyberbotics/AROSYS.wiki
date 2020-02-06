@@ -26,7 +26,7 @@ Welcome to this section which presents the steps to import components/systems in
   * Search for the component and select it.
   * Make a right-click on it and select `Run Code-Generation`.
   * Make a right-click on it and select `Build Configurations > Build Selected` and click on `OK` button.
-  * If you encounter a build error, please delete the following folder : `opcua-backend`, `smartsoft/build` and `smartsoft/src-gen`. Then, make again the two previous steps.
+  * If you encounter a build error, please delete the following folders : `opcua-backend`, `smartsoft/build` and `smartsoft/src-gen`. Then, make again the two previous steps.
 * On the top right, there is an white rectangle with the letter S inside. Click on it and the _Project explorer_ on the left will change.
 * Search for the system that you want to deploy and select it.
   * Make a right-click on it and select `Run Code-Generation`.
