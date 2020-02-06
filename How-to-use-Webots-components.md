@@ -75,7 +75,7 @@ Continue with the last tab. This file is accessible from the _Project explorer_ 
 
 **Configure Webots parameters**
 
-After having generated the code, folders will have been created in `smartsoft>src`. There exists one for each component of the system. They have the name of the component completed by `_data`. You have to configure the ones of Webots. The following explainations are specific for the example but are also generic.
+After having generated the code, folders have been created in `smartsoft>src`, one folder per component of the system. They have the name of the component appended by `_data`. You have to configure the ones of Webots. The following explanations use some specific components as illustration but can easily be extrapolated for other components.
 
 * **`ComponentWebots_data`** is the folder which store the simulation [world file](https://cyberbotics.com/doc/reference/webots-world-files). It includes all the parameters for physics, lights, view as well as the objects, textures and robots used. You have some rules to follow :
   * The world file have to be called `world.wbt` and has to be in the folder `worlds` such as `ComponentWebots_data/worlds/world.wbt`.
@@ -84,9 +84,9 @@ After having generated the code, folders will have been created in `smartsoft>sr
 
 * **`ComponentsWebotsPioneer3DX_data`** (or any robot) needs a file called `robotName.txt` with inside the string of the name field of the robot. For this example, if you look at the [Pioneer 3-DX PROTO](https://cyberbotics.com/doc/guide/pioneer-3dx#pioneer3dx-proto) from Webots, you will find the name `Pioneer 3-DX`. For the following instruction, this robot will be the primary robot.
 
-* **`ComponentsWebotsLidar_data`** (or any sensor) is a bit tricky. As for robot's component, it will need a file called `robotName.txt` with inside the string of the name field of the secondary robot. Secondary robot is a robot node inside the primary robot (as a children). In this secondary robot, the robot's name has to be changed to `Lidar` or what you want but stay consistent with the component's name. Please look below at the code 1 which shows the world file of a system without `ComponentsWebotsLidar` and code 2 with it.
+* **`ComponentsWebotsLidar_data`** (or any sensor) is a bit tricky. As for the robot's component, it will need a file called `robotName.txt` with inside the string of the name field of the secondary robot. A secondary robot is a robot node inside the primary robot (as a child). In this secondary robot, the robot's name has to be changed to `Lidar` or what you want but stay consistent with the component's name. Please look below at code 1 which shows the world file of a system without `ComponentsWebotsLidar` and code 2 with it.
 
-* For each robot (primary and secondary), you have to select the `extern` controller in order that [Webots simulator](https://cyberbotics.com/) lets SmartSoft control the simulation.
+* For each robot (primary and secondary), you have to attribute the `extern` controller (in Webots) in order that [Webots simulator](https://cyberbotics.com/) lets SmartSoft control the simulation.
 
 **Code 1 : Without `ComponentsWebotsLidar`**  
 ```
