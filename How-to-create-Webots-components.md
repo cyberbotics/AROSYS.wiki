@@ -15,23 +15,24 @@ This step is carried out just like any other component.
 * Select `File`>`New`>`Component Project (Tier 3)`.
 * Choose a name for the component respecting the convention. Here type `ComponentWebotsLidar` and click on `Next` button.
 * Choose to add some _SmartMDSD Model Types_. The default checked box are sufficient for this example, so click on `Next` button.
-* Include in the component the communication objects you need. Select  `CommBasicObjects`. Don't worry if you miss a communication object, you can still add it after.
+* Include in the component the _communication objects_ you need. Select  `CommBasicObjects`. Don't worry if you miss a _communication object_, you can still add it after.
 * Then, click on `Finish` button. The interface will change and open the model tab.
 
 ***
 
 **Step 2:** Create the component model
+
 When creating a component model, you have to find which inputs/outputs you need to implement to be consistent with all existing components. The aim is to match one of them with modifications to realize the same task. For this example, the `SmartGazeboBaseServer` or `SmartPioneerBaseServer` integrates directly the laser acquisition and transmission for `ComponentLaserObstacleAvoid`. The `ComponentWebotsLidar`'s goal is to extract these functions and create a new component model.
 
 This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the file icon called `ComponentWebotsLidar.component`. Double-click on the file to edit the `Model`. Use the _Palette_ on the right for the following instructions.
 
 > **Note** : If the _Palette_ panel is not visible, there is a small triangle to open it in the top right corner of the window's tab.
 
-* If you miss some communication objects when creating the component, click on `ImportDomainModels` and drag them into the window. Then, check the elements needed and click on `OK` button.
+* If you miss some _communication objects_ when creating the component, click on `ImportDomainModels` and drag them into the window. Then, check the elements needed and click on `OK` button.
 * Click on `Activity` from sub-menu `Activity Tools` and drag it into the component box. Rename it as _LaserTask_ by double-clicking on the activity or using the `Properties` tab.
 * Click on `PeriodicTimer` from sub-menu `Activity Tools` and drag it into the activity box.
 * Click on `InputPort` from sub-menu `Component Tools` and drag it into the component box. Select the right service for the input port which is `Forking Service Definition BaseStateService`. It serves to adjust the calculation coming from the lidar by setting its pose according to the robot.
-* Click on `OutputPort` from sub-menu `Component Tools` and drag it into the component box. Select the right service for the output port which is `Forking Service Definition LaserService` and the linked activity `LaserTask`. It serves to transmit lidar data to other components.
+* Click on `OutputPort` from sub-menu `Component Tools` and drag it into the component box. Select the right service for the output port which is `Forking Service Definition LaserService` and then the activity `LaserTask` to link them together. It serves to transmit lidar data to other components.
 * Click on `MandatoryInputLink` from sub-menu `Component Tools` and relies `LaserTask`'s activity to the input port `BaseStateServiceIn`. Go in the `Properties` tab and check `Optional` option.
 * Save the file. The result is shown in the following figure.
 
@@ -58,7 +59,7 @@ The code implementation is quite generic but requires adaptations for each case 
 * **`ComponentWebotsLidarCore.cc`** You can copy the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/ComponentWebotsLidarCore.cc) which starts after the message printed. This portion of code serves to check if a robot name is defined in order to connect to the right robot to the right controller when it creates the robot instance.
 
 * **`LaserTask.hh`** You can have a look at the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/LaserTask.hh). It serves for :
-  * Include communication objects headers and Webots headers
+  * Include _communication objects_ headers and Webots headers
   * Define some specific constant parameters
   * Define private variables and functions which are used for Webots, communicate between ports and to do some threading
   * Define public variables which are used through the execution of the program.
