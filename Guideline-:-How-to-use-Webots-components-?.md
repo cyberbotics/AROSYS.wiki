@@ -88,7 +88,7 @@ After having generated the code, folders will have been created in `smartsoft>sr
 
 * For each robot (primary and secondary), you have to select the `extern` controller in order that Webots let SmartSoft control the simulation.
 
-**CODE 1 : Without `ComponentsWebotsLidar`**  
+**Code 1 : Without `ComponentsWebotsLidar`**  
 ```
 #VRML_SIM R2020a utf8
 WorldInfo {
@@ -117,7 +117,7 @@ Pioneer3dx { # Primary robot
   ]
 }
 ```
-**CODE 2 : With `ComponentsWebotsLidar`**
+**Code 2 : With `ComponentsWebotsLidar`**
 ```
 #VRML_SIM R2020a utf8
 WorldInfo {
