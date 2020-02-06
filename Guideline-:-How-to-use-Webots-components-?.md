@@ -26,7 +26,7 @@ This step is carried out just like any other system.
 
 Start with tab the most on the right. This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the third file icon called `SystemWebotsLaserObstacleAvoidP3dx.target`. Double-click on the file to edit the `TargetPlatform`. Use the _Palette_ on the right for the following instructions.
 
-> **Note** : If the _Palette_ panel is not visible, there is a small triangle to open it in the top right corner of this window's tab.
+> **Note** : If the _Palette_ panel is not visible, there is a small triangle to open it in the top right corner of the window's tab.
 
 * Click on `TargetPlatform` and drag it into the window. One box `PC1` and one box `TargetMiddlewares` inside appears.
 * Click on `NetworkInterface` and drag it into the `PC1` box.
@@ -37,10 +37,10 @@ Start with tab the most on the right. This file is accessible from the _Project 
 
 Continue with the middle tab. This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the second file icon called `SystemWebotsLaserObstacleAvoidP3dx.componentArch`. Double-click on the file to edit the `ComponentArchitecture`. Use the _Palette_ on the right for the following instructions.
 
-> **Note** : If the _Palette_ panel is not visible, there is a small triangle to open it in the top right corner of this window's tab.
+> **Note** : If the _Palette_ panel is not visible, there is a small triangle to open it in the top right corner of the window's tab.
 
-* If you miss some components when creating the system, click on `ImportComponents` and drag it into the window. Then, check the components needed and click on `OK` button.
-* Click on `ComponentInstance` and drag it into the window. Select all the component that you need for your system. For the example, select all of them and then, arrange their position and shape.
+* If you miss some components when creating the system, click on `ImportComponents` and drag them into the window. Then, check the components needed and click on `OK` button.
+* Click on `ComponentInstance` and drag it into the window. Select all the component that you need for your system. For this tutorial, select all of them and then, arrange their position and shape.
 * Click on `Connection` and relies components together with respect to the service used. The results is shown in the next figure.
 * Save the file.
 
@@ -50,12 +50,12 @@ Continue with the middle tab. This file is accessible from the _Project explorer
 
 Continue with the last tab. This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the second file icon called `SystemWebotsLaserObstacleAvoidP3dx.deployment`. Double-click on the file to edit the `Deployment`. Use the _Palette_ on the right for the following instructions.
 
-> **Note** : If the _Palette_ panel is not visible, there is a small triangle to open it in the top right corner of this window's tab.
+> **Note** : If the _Palette_ panel is not visible, there is a small triangle to open it in the top right corner of the window's tab.
 
 * Click on `TargetPlatformReference` and drag it into the window. Select `Definition PC1` from the pop-up window and click on `Finish` button.
 * Click on `UploadDirectory` and drag it into the `PC1` box.
 * Click on `NetworkInterface` and drag it into the `PC1` box. Select `Network Interface eth1` from the pop-up window and click on `Finish` button.
-* Click on `ComponentArtefact` and drag it into the window. Select all the component that you include in the model of the previous tab. Arrange them around the `PC1` box.
+* Click on `ComponentArtefact` and drag it into the window. Select all the component that you included in the model of the previous tab. Arrange them around the `PC1` box.
 * Click on `NamingService` and drag it into the window.
 * Click on `Deployment` and relies each component to the `PC1` box. Do the same for the `NamingService`. The results is shown in the next figure.
 * Save the file.
@@ -75,10 +75,8 @@ Continue with the last tab. This file is accessible from the _Project explorer_ 
 
 **Configure Webots parameters**
 
-After having generated the code, folders will have been created in `smartsoft>src`. There exists one for each component of the systems. They have the name of the component completed by `_data`. You have to configure the ones of Webots. The following explainations are specific for the example but are also generic.
-***
-CHOOSE THE BEST REPRESENTATION BELOW
-***
+After having generated the code, folders will have been created in `smartsoft>src`. There exists one for each component of the system. They have the name of the component completed by `_data`. You have to configure the ones of Webots. The following explainations are specific for the example but are also generic.
+
 * **`ComponentWebots_data`** is the folder which store the simulation [world file](https://cyberbotics.com/doc/reference/webots-world-files). It includes all the parameters for physics, lights, view as well as the objects, textures and robots used. You have some rules to follow :
   * The world file have to be called `world.wbt` and has to be in the folder `worlds` such as `ComponentWebots_data/worlds/world.wbt`.
   * Textures have to be in the folder `textures` such as `ComponentWebots_data/worlds/textures/grass.jpg`.
@@ -86,11 +84,11 @@ CHOOSE THE BEST REPRESENTATION BELOW
 
 * **`ComponentsWebotsPioneer3DX_data`** (or any robot) needs a file called `robotName.txt` with inside the string of the name field of the robot. For this example, if you look at the [Pioneer 3-DX PROTO](https://cyberbotics.com/doc/guide/pioneer-3dx#pioneer3dx-proto) from Webots, you will find the name `Pioneer 3-DX`. For the following instruction, this robot will be the primary robot.
 
-* **`ComponentsWebotsLidar_data`** (or any sensors) is a bit tricky. As for robot's component, it will need a file called `robotName.txt` with inside the string of the name field of the secondary robot. Secondary robot is a robot node inside the primary robot (as a children). In this secondary robot, the robot's name has to be changed to `Lidar` or what you want but stay consistent with the component's name. Please look below at the code 1 which shows the world file of a system without `ComponentsWebotsLidar` and code 2 with it.
+* **`ComponentsWebotsLidar_data`** (or any sensor) is a bit tricky. As for robot's component, it will need a file called `robotName.txt` with inside the string of the name field of the secondary robot. Secondary robot is a robot node inside the primary robot (as a children). In this secondary robot, the robot's name has to be changed to `Lidar` or what you want but stay consistent with the component's name. Please look below at the code 1 which shows the world file of a system without `ComponentsWebotsLidar` and code 2 with it.
 
-* For each robot (primary and secondary), you have to select the "extern" controller in order that Webots let SmartSoft to control the simulation.
+* For each robot (primary and secondary), you have to select the `extern` controller in order that Webots let SmartSoft control the simulation.
 
-**CODE 1 : Without ComponentsWebotsLidar**  
+**CODE 1 : Without `ComponentsWebotsLidar`**  
 ```
 #VRML_SIM R2020a utf8
 WorldInfo {
@@ -119,7 +117,7 @@ Pioneer3dx { # Primary robot
   ]
 }
 ```
-**CODE 2 : With ComponentsWebotsLidar**
+**CODE 2 : With `ComponentsWebotsLidar`**
 ```
 #VRML_SIM R2020a utf8
 WorldInfo {
