@@ -1,10 +1,6 @@
-# Guideline to create new components for Webots
-## For Components
-It is important to be consistent with the name used for new components. It should always start with `ComponentWebots` then add a clear name such as `ComponentWebotsRGBCamera`.
+# Guideline - how to use Webots components
 
-
-
-## For Systems
+## In Systems
 If you want to replace the simulator in your system by Webots simulator, please start at **step 3**. Otherwise, the following instructions will explain how to create from scratch a system using Webots components to reproduce the `SystemLaserObstacleAvoidP3dxPlayerStageSimulator` which is presented in the following figure. It will also give you specific instructions that you have to follow for Webots components in order to make the simulation running.
 
 ![Reference system for the tutorial](images/ReferenceSystem.png)
