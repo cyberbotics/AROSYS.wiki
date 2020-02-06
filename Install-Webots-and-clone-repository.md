@@ -25,7 +25,7 @@ Welcome to this section which presents the steps to install the [Webots simulato
 * It is possible that you get a warning message about your graphical configuration.
 * In menu `Tools`, under `Preferences`, you can change some parameters such as the _OpenGL_ ones for the graphics. Another one useful is the _Startup mode_ under the _General_ tab, to define the behavior of [Webots simulator](https://cyberbotics.com/) when opening a world.
 * You can follow the _Webots Guided Tour_ to discover [Webots features](https://cyberbotics.com/#features) through examples.
-* You can close [Webots](https://cyberbotics.com/) software.
+* You can close the [Webots](https://cyberbotics.com/) software.
 
 
 ## 3. Clone the repository
