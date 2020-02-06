@@ -1,4 +1,4 @@
-Welcome to this section which presents the steps to import components/system in the [SmartsoftMDSD Toolchain](https://wiki.servicerobotik-ulm.de/smartmdsd-toolchain:start) software and how to deploy a system. 
+Welcome to this section which presents the steps to import components/system in the [SmartsoftMDSD Toolchain](https://wiki.servicerobotik-ulm.de/smartmdsd-toolchain:start) software and how to deploy a system.
 
 **Previous step:** [Install Webots and clone repository](https://github.com/DavidMansolino/AROSYS/wiki/Install-Webots-and-clone-repository)
 
@@ -6,7 +6,7 @@ Welcome to this section which presents the steps to import components/system in 
 * Open `SmartMDSD Toolchain v3.12`.
 * Click on the tab `Progress` on the bottom right to see what is happening.
 * It takes time but wait until the _C/C++ Indexer_ is finished and do nothing during this time.
-  * It is possible that the `SmartMDSD Toolchain v3.12` close itself. Launch it again until it finished the _C/C++ Indexer_. 
+  * It is possible that the `SmartMDSD Toolchain v3.12` close itself. Launch it again until it finished the _C/C++ Indexer_.
   * It is also possible that it may turn grey and seem to do nothing. Wait 10 minutes before closing and reopening it.
   * An error message can pop-up saying that it goes out of memory. Choose the option `No` to avoid exiting the software.
   * It may be that the software is really blocked. Close it and reopen it to finish indexing.
@@ -19,9 +19,9 @@ Welcome to this section which presents the steps to import components/system in 
 * Wait again until the _C/C++ Indexer_ is finished. It should be faster than the first time.
 
 ## 2. Verify/configure WEBOTS_HOME
-The last configuration to do is to add the path to [Webots](https://cyberbotics.com/) in your profile session. 
+The last configuration to do is to add the path to [Webots](https://cyberbotics.com/) in your profile session.
 * Open a terminal.
-* Modify the command if you changed the location of [Webots](https://cyberbotics.com/) installation folder otherwise this should be used: `echo -e "export WEBOTS_HOME=/home/smartsoft/SOFTWARE/webots" >> ~/.profile` 
+* Modify the command if you changed the location of [Webots](https://cyberbotics.com/) installation folder otherwise this should be used: `echo -e "export WEBOTS_HOME=/home/smartsoft/SOFTWARE/webots" >> ~/.profile`
 * Restart the Virtual Machine image to apply the modification.
 
 ## 3. Deploy the system
@@ -47,7 +47,8 @@ The last configuration to do is to add the path to [Webots](https://cyberbotics.
 ## Congratulations!
 You just finished the tutorial to use `SmartMDSD Toolchain v3.12` with the [Webots Simulator](https://cyberbotics.com/) simulator. You can now used others worlds with others robots and others controllers.
 
+For tutorial on how to use [Webots](https://cyberbotics.com/) components, please refer to the [Guideline : how to use Webots components](https://github.com/DavidMansolino/AROSYS/wiki/Guideline-:-How-to-use-Webots-components-%3F).
 
-For tutorials on how to create [Webots](https://cyberbotics.com/) component, please refer to the [Guideline to create new Webots component](https://github.com/DavidMansolino/AROSYS/wiki/Guideline-to-create-new-Webots-component).
+For tutorial on how to create [Webots](https://cyberbotics.com/) components, please refer to the [Guideline : how to create Webots components](https://github.com/DavidMansolino/AROSYS/wiki/Guideline-:-how-to-create-Webots-components-%3F).
 
-For tutorials on how to create SmartMDSD component, system and more, please refer to the [technical Wiki](https://wiki.servicerobotik-ulm.de/tutorials:start) of [Service Robotics](http://www.servicerobotik-ulm.de/wpr/) from [Ulm University of Applied Sciences](https://studium.hs-ulm.de/en/Pages/Incomings.aspx). 
+For tutorials on how to create SmartMDSD component, system and more, please refer to the [technical Wiki](https://wiki.servicerobotik-ulm.de/tutorials:start) of [Service Robotics](http://www.servicerobotik-ulm.de/wpr/) from [Ulm University of Applied Sciences](https://studium.hs-ulm.de/en/Pages/Incomings.aspx).
