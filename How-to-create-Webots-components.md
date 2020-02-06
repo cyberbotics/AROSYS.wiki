@@ -63,7 +63,7 @@ The code implementation is quite generic but requires adaptations for each case 
   * Include _communication objects_ headers and Webots headers.
   * Define some specific constant parameters.
   * Define private variables and functions which are used for Webots, communicate between ports and to do some threading.
-  * Define public variables which are used through the execution of the program.
+  * Define public variables which are used througsh the execution of the program.
 
 * **`LaserTask.cc`** You can have a look at the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/LaserTask.cc). Some functions can be copied as it since they don't need to be modified : the `constructor`, the `destructor`, `int activityName::on_exit()` and `void activityName::runStep(webots::Robot *robot)`.
 
