@@ -22,7 +22,7 @@ This step is carried out just like any other component.
 
 **Step 2:** Create the component model
 
-When creating a component model, you have to find which inputs/outputs you need to implement to be consistent with all existing components. The aim is to match one of them with modifications to realize the same task. For this example, the `SmartGazeboBaseServer` or `SmartPioneerBaseServer` integrates directly the laser acquisition and transmission for `ComponentLaserObstacleAvoid`. The `ComponentWebotsLidar`'s goal is to extract these functions and create a new component model.
+When creating a component model, you have to find which inputs/outputs need to be implemented to stay consistent with all existing components. The aim is to match one of them with modifications to realize the same task. For this example, the `SmartGazeboBaseServer` or `SmartPioneerBaseServer` integrates directly the laser acquisition and transmission for `ComponentLaserObstacleAvoid`. The `ComponentWebotsLidar`'s goal is to extract these functions and create a new component model.
 
 This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the file icon called `ComponentWebotsLidar.component`. Double-click on the file to edit the `Model`. Use the _Palette_ on the right for the following instructions.
 
@@ -43,13 +43,14 @@ This file is accessible from the _Project explorer_ on the left. Open the _model
 
 **Step 1:** Generate the code
 
-* Search for the component you created and select it.
-  * Make a right-click on it and select `Build Configurations > Clean All` and click on `OK` button.
-  * Make a right-click on it and select `Run Code-Generation`.
-  * Make a right-click on it and select `Build Configurations > Build Selected` and click on `OK` button.
-  * Normally it should build successfully since the code generated is the one from SmartSoft.
+Search for the component you created and select it.
+* Make a right-click on it and select `Build Configurations > Clean All` and click on `OK` button.
+* Make a right-click on it and select `Run Code-Generation`.
+* Make a right-click on it and select `Build Configurations > Build Selected` and click on `OK` button.
+* Normally it should build successfully since the code generated is the one from SmartSoft.
 
 **Step 2:** Implementation
+
 The code implementation is quite generic but requires adaptations for each case depending on the sensor being implemented. Some files are not modified at all, such as `CompHandler.*`, `SmartStateChangeHandler.*` and `startstop-hooks.sh`.
 
 * **`CMakeLists.txt`** You can copy all the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/CMakeLists.txt).
