@@ -1,9 +1,43 @@
 # How to create Webots components ?
 
 ## Naming convention
-It is important to be consistent with the name used for new components. It should always start with `ComponentWebots` then add a clear name such as `ComponentWebotsRGBCamera`.
+It is important to be consistent with the name used for new components. It should always start with `ComponentWebots` then add a clear name designing the function such as `ComponentWebotsRGBCamera`. For systems, we recommend to use `SystemWebots` following by the task done and the robot used such as `SystemWebotsPathFollowingRobotino3`. A better convention would be to create name like this : `System` + `Task` + `Robot` + `Simulator/RealWorld` since the system is created for one particular application and robots/simulators can be easily replaced.
 
 ## Type of component
-Robot
-sensors
-...
+
+### ComponentWebotsSensors
+To explain the steps involved in the realization of a new sensor component for Webots, the `ComponentWebotsLidar` will be used as an example.
+
+**Step 1:** Create a component
+
+This step is carried out just like any other component.
+* Open `SmartMDSD Toolchain v3.12`.
+* On the top right, there is an white rectangle with the letter C inside. Click on it and the _Project explorer_ on the left will change.
+* Select `File`>`New`>`Component Project (Tier 3)`.
+* Choose a name for the component respecting the convention. Here type `ComponentWebotsLidar` and click on `Next` button.
+* Choose to add some _SmartMDSD Model Types_. The default checked box are sufficient for this example, so click on `Next` button.
+* Include in the component the communication objects you need. Select  `CommBasicObjects`. Don't worry if you miss a communication object, you can still add it after.
+* Then, click on `Finish` button. The interface will change and open the model tab.
+
+***
+
+**Step 2:** Create the component model
+When creating a component model, you have to find which inputs/outputs you need to implement to be consistent with all existing components. The aim is to match one of them with modifications to realize the same task. For this example, the `SmartGazeboBaseServer` or `SmartPioneerBaseServer` integrates directly the laser acquisition and transmission for `ComponentLaserObstacleAvoid`. The `ComponentWebotsLidar`'s goal is to extract these functions and create a new component model.
+
+This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the file icon called `ComponentWebotsLidar.component`. Double-click on the file to edit the `Model`. Use the _Palette_ on the right for the following instructions.
+
+> **Note** : If the _Palette_ panel is not visible, there is a small triangle to open it in the top right corner of the window's tab.
+
+* If you miss some communication objects when creating the component, click on `ImportDomainModels` and drag them into the window. Then, check the elements needed and click on `OK` button.
+* Click on `Activity` from sub-menu `Activity Tools` and drag it into the component box. Rename it as _LaserTask_ by double-clicking on the activity or using the `Properties` tab.
+* Click on `PeriodicTimer` from sub-menu `Activity Tools` and drag it into the activity box.
+* Click on `InputPort` from sub-menu `Component Tools` and drag it into the component box. Select the right service for the input port which is `Forking Service Definition BaseStateService`. It serves to adjust the calculation coming from the lidar by setting its pose according to the robot.
+* Click on `OutputPort` from sub-menu `Component Tools` and drag it into the component box. Select the right service for the output port which is `Forking Service Definition LaserService` and the linked activity `LaserTask`. It serves to transmit lidar data to other components.
+* Click on `MandatoryInputLink` from sub-menu `Component Tools` and relies `LaserTask`'s activity to the input port `BaseStateServiceIn`. Go in the `Properties` tab and check `Optional` option.
+* Save the file. The result is shown in the following figure.
+
+![ComponentWebotsLidar](images/ComponentWebotsLidarComponentDefinition.jpg)
+
+***
+
+### ComponentWebotsRobot
