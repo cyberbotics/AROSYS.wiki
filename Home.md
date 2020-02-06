@@ -11,6 +11,6 @@ The steps to achieved this will be detailed according to the following plan:
 [#2](https://wiki.servicerobotik-ulm.de/virtual-machine) and
 [#3](https://wiki.servicerobotik-ulm.de/tutorials:vm-welcome)).
 
-If you want to follow a tutorial showing how to use Webots components when creating a system from scratch, you can follow the guideline [How to use Webots components ?](How-to-use-Webots-components)
+If you want to follow a tutorial showing how to use Webots components when creating a system from scratch, you can follow the guideline [How to use Webots components](How-to-use-Webots-components).
 
-If you wish to contribute to the development of a new Webots component, you can follow the guideline [How to create Webots components ?](How-to-create-Webots-components)
+If you wish to contribute to the development of a new Webots component, you can follow the guideline [How to create Webots components](How-to-create-Webots-components).
