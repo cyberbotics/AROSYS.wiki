@@ -16,7 +16,7 @@ Welcome to this section which presents the steps to install the [Webots simulato
 * Open internet, go on the [Webots website](https://cyberbotics.com/#download) to download the latest Linux archive version.
 * Extract the archive (right-click and `Extract here` or use `tar -xvjf file.tar.b2z`)
 * Move the `webots` folder into `/home/smartsoft/SOFTWARE/`
-* Delete the archive to save space of the VMi.
+* Delete the archive to save space on the VM.
 
 **Step 2:** Launch
 * Open a terminal and go in the `webots` folder: `cd /home/smartsoft/SOFTWARE/webots`
@@ -25,7 +25,7 @@ Welcome to this section which presents the steps to install the [Webots simulato
 * It is possible that you get a warning message about your graphical configuration.
 * In menu `Tools`, under `Preferences`, you can change some parameters such as the _OpenGL_ ones for the graphics. Another one useful is the _Startup mode_ under the _General_ tab, to define the behavior of [Webots simulator](https://cyberbotics.com/) when opening a world.
 * You can follow the _Webots Guided Tour_ to discover [Webots features](https://cyberbotics.com/#features) through examples.
-* You can close [Webots](https://cyberbotics.com/) software.
+* You can close the [Webots](https://cyberbotics.com/) software.
 
 
 ## 3. Clone the repository
