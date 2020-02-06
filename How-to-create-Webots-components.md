@@ -1,11 +1,9 @@
-# How to create Webots components ?
-
-## Naming convention
+# Naming convention
 It is important to be consistent with the name used for new components. It should always start with `ComponentWebots` then add a clear name designing the function such as `ComponentWebotsRGBCamera`. For systems, we recommend to use `SystemWebots` following by the task done and the robot used such as `SystemWebotsPathFollowingRobotino3`. A better convention would be to create name like this : `System` + `Task` + `Robot` + `Simulator/RealWorld` since the system is created for one particular application and robots/simulators can be easily replaced.
 
-## Type of component
+# Type of component
 
-### ComponentWebotsSensors
+## ComponentWebotsSensors
 To explain the steps involved in the realization of a new sensor component for Webots, the `ComponentWebotsLidar` will be used as an example.
 
 **Step 1:** Create a component
