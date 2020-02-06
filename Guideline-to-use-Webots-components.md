@@ -82,17 +82,68 @@ CHOOSE THE BEST REPRESENTATION BELOW
 
 * **ComponentsWebotsPioneer3DX_data** (or any robot) needs a file called `robotName.txt` with inside the string of the name field of the robot. For this example, if you look at the [Pioneer 3-DX PROTO](https://cyberbotics.com/doc/guide/pioneer-3dx#pioneer3dx-proto) from Webots, you will find the name `Pioneer 3-DX`. For the following instruction, this robot will be the primary robot.
 
-* `ComponentsWebotsLidar_data` (or any sensors) is a bit tricky. As for robot's component, it will need a file called `robotName.txt` with inside the string of the name field of the secondary robot. Secondary robot is a robot node inside the primary robot (as a children). In this secondary robot, the robot's name has to be changed to `Lidar`. Please look at the code 1 which shows the world file of a system without `ComponentsWebotsLidar` and code 2 with it.
+* `ComponentsWebotsLidar_data` (or any sensors) is a bit tricky. As for robot's component, it will need a file called `robotName.txt` with inside the string of the name field of the secondary robot. Secondary robot is a robot node inside the primary robot (as a children). In this secondary robot, the robot's name has to be changed to `Lidar` or what you want but stay consistent with the component's name. Please look at the code 1 which shows the world file of a system without `ComponentsWebotsLidar` and code 2 with it.
 
-**CODE 1**  
+**CODE 1 : Without ComponentsWebotsLidar**  
 ```
-  **Code 1**
-  dsada
+#VRML_SIM R2020a utf8
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.10293827833600912 0.9728353655005681 0.2073525077846757 2.2417544015195427
+  position 4.697927742004711 2.5359574393586644 -3.8935842558599614
+}
+TexturedBackground {
+  skybox FALSE
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 5 5
+  floorTileSize 2 2
+  wallThickness 0.1
+  wallHeight 0.5
+}
+Pioneer3dx { # Primary robot
+  extensionSlot [ # See the difference here with the next code
+    SickLms291 {
+      translation 0 0.22 0
+    }
+  ]
+}
 ```
-**CODE 2**
+**CODE 2 : With ComponentsWebotsLidar**
 ```
-  **Code 1**
-  dsada
+#VRML_SIM R2020a utf8
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.10293827833600912 0.9728353655005681 0.2073525077846757 2.2417544015195427
+  position 4.697927742004711 2.5359574393586644 -3.8935842558599614
+}
+TexturedBackground {
+  skybox FALSE
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 5 5
+  floorTileSize 2 2
+  wallThickness 0.1
+  wallHeight 0.5
+}
+Pioneer3dx { # Primary robot
+  extensionSlot [ # See the difference here with the previous code
+    Robot { # Secondary robot
+      translation 0 0.22 0
+      children [
+        SickLms291 {
+        }
+      ]
+      name "Lidar" # Don't forget to change the name
+    }
+  ]
+}
 ```
 
 ***
