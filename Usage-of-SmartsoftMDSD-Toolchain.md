@@ -18,13 +18,7 @@ Welcome to this section which presents the steps to import components/systems in
 * Verify that all the items will be added and click on the `Finish` button.
 * Wait again until the _C/C++ Indexer_ is finished. It should be faster than the first time.
 
-## 2. Verify/configure WEBOTS_HOME
-The last configuration to do is to add the path to [Webots](https://cyberbotics.com/) in your profile session.
-* Open a terminal.
-* Modify the command if you changed the location of [Webots](https://cyberbotics.com/) installation folder otherwise this should be used: `echo -e "export WEBOTS_HOME=/home/smartsoft/SOFTWARE/webots" >> ~/.profile`
-* Restart the Virtual Machine image to apply the modification.
-
-## 3. Deploy the system
+## 2. Deploy the system
 **Step 1:** Generate the code and build the components
 * Open `SmartMDSD Toolchain v3.12`.
 * On the top right, there is an white rectangle with the letter C inside. Click on it and the _Project explorer_ on the left will change.

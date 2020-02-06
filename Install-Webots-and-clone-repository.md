@@ -27,11 +27,16 @@ Welcome to this section which presents the steps to install the [Webots simulato
 * You can follow the _Webots Guided Tour_ to discover [Webots features](https://cyberbotics.com/#features) through examples.
 * You can close the [Webots](https://cyberbotics.com/) software.
 
-
 ## 3. Clone the repository
 * Return in the terminal and go in the `repos` folder of Smartsoft: `cd /home/smartsoft/SOFTWARE/smartsoft/repos/`
 * Clone the repository: `git clone https://github.com/DavidMansolino/AROSYS.git`
 
 The installation of [Webots](https://cyberbotics.com/) and the copy of the [AROSYS repository](https://github.com/DavidMansolino/AROSYS.git) are complete.
+
+## 4. Verify/configure WEBOTS_HOME
+The last configuration to do is to add the path to [Webots](https://cyberbotics.com/) in your profile session.
+* Open a terminal.
+* Modify the command if you changed the location of [Webots](https://cyberbotics.com/) installation folder otherwise this should be used: `echo -e "export WEBOTS_HOME=/home/smartsoft/SOFTWARE/webots" >> ~/.profile`
+* Restart the Virtual Machine image to apply the modification.
 
 **Next step:** [Usage of SmartsoftMDSD Toolchain](Usage-of-SmartsoftMDSD-Toolchain)
