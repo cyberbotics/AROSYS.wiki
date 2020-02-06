@@ -1,13 +1,14 @@
 # How to use Webots components ?
 
 ## In Systems
-If you want to replace the simulator in your system by [Webots](https://cyberbotics.com/) simulator, please start at **step 3**. Otherwise, the following instructions will explain how to create from scratch a system using Webots components to reproduce the `SystemLaserObstacleAvoidP3dxPlayerStageSimulator` which is presented in the following figure. It will also give you specific instructions that you have to follow for Webots components in order to make the simulation running.
+If you want to replace the simulator in your system by [Webots](https://cyberbotics.com/) simulator, please start at **step 3**. Otherwise, the following instructions will explain how to create from scratch a system using Webots components to reproduce the `SystemLaserObstacleAvoidP3dxPlayerStageSimulator` which is presented in the following figure. It will also give you specific instructions that you have to follow for Webots components in order to make the simulation running at **step 3**.
 
 ![Reference system for the tutorial](images/ReferenceSystem.png)
 
 ***
 
 **Step 1:** Create a system
+
 This step is carried out just like any other system.
 * Open `SmartMDSD Toolchain v3.12`.
 * On the top right, there is an white rectangle with the letter S inside. Click on it and the _Project explorer_ on the left will change.
@@ -23,7 +24,9 @@ This step is carried out just like any other system.
 
 **TargetPlatform**
 
-Start with tab the most on the right. This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the third file icon called `SystemWebotsLaserObstacleAvoidP3dx.target`. Double-click on the file to edit the `TargetPlatform`. Use the _Palette_ on the right (if not visible, there is a small triangle (pointing on the left) to open it in the top right corner of this window).
+Start with tab the most on the right. This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the third file icon called `SystemWebotsLaserObstacleAvoidP3dx.target`. Double-click on the file to edit the `TargetPlatform`. Use the _Palette_ on the right for the following instructions.
+
+> **Note** : If the _Palette_ panel is not visible, there is a small triangle to open it in the top right corner of this window's tab.
 
 * Click on `TargetPlatform` and drag it into the window. One box `PC1` and one box `TargetMiddlewares` inside appears.
 * Click on `NetworkInterface` and drag it into the `PC1` box.
@@ -32,7 +35,9 @@ Start with tab the most on the right. This file is accessible from the _Project 
 
 **ComponentArchitecture**
 
-Continue with the middle tab. This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the second file icon called `SystemWebotsLaserObstacleAvoidP3dx.componentArch`. Double-click on the file to edit the `ComponentArchitecture`. Use the _Palette_ on the right (if not visible, there is a small triangle (pointing on the left) to open it in the top right corner of this window).
+Continue with the middle tab. This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the second file icon called `SystemWebotsLaserObstacleAvoidP3dx.componentArch`. Double-click on the file to edit the `ComponentArchitecture`. Use the _Palette_ on the right for the following instructions.
+
+> **Note** : If the _Palette_ panel is not visible, there is a small triangle to open it in the top right corner of this window's tab.
 
 * If you miss some components when creating the system, click on `ImportComponents` and drag it into the window. Then, check the components needed and click on `OK` button.
 * Click on `ComponentInstance` and drag it into the window. Select all the component that you need for your system. For the example, select all of them and then, arrange their position and shape.
@@ -43,7 +48,9 @@ Continue with the middle tab. This file is accessible from the _Project explorer
 
 **Deployment**
 
-Continue with the last tab. This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the second file icon called `SystemWebotsLaserObstacleAvoidP3dx.deployment`. Double-click on the file to edit the `Deployment`. Use the _Palette_ on the right (if not visible, there is a small triangle (pointing on the left) to open it in the top right corner of this window).
+Continue with the last tab. This file is accessible from the _Project explorer_ on the left. Open the _model_ folder and unfold the second file icon called `SystemWebotsLaserObstacleAvoidP3dx.deployment`. Double-click on the file to edit the `Deployment`. Use the _Palette_ on the right for the following instructions.
+
+> **Note** : If the _Palette_ panel is not visible, there is a small triangle to open it in the top right corner of this window's tab.
 
 * Click on `TargetPlatformReference` and drag it into the window. Select `Definition PC1` from the pop-up window and click on `Finish` button.
 * Click on `UploadDirectory` and drag it into the `PC1` box.
