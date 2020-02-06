@@ -6,6 +6,7 @@ It is important to be consistent with the name used for new components. It shoul
 ## ComponentWebotsSensors
 To explain the steps involved in the realization of a new sensor component for Webots, the `ComponentWebotsLidar` will be used as an example.
 
+### 1. Model composition
 **Step 1:** Create a component
 
 This step is carried out just like any other component.
@@ -35,6 +36,9 @@ This file is accessible from the _Project explorer_ on the left. Open the _model
 * Save the file. The result is shown in the following figure.
 
 ![ComponentWebotsLidar](images/ComponentWebotsLidarComponentDefinition.jpg)
+
+
+### 2. Code implementation
 
 ***
 
