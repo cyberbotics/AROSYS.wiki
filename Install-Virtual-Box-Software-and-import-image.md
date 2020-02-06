@@ -8,7 +8,7 @@ Welcome to this section which presents the steps to install the Virtual Box soft
 
 **Step 2:** Download the virtual machine appliance (.ova file)
 
-On this [website](https://web2.servicerobotik-ulm.de/files/virtual-machine/?C=M;O=D) (or see [ref. 2](https://wiki.servicerobotik-ulm.de/virtual-machine)), take the version `v.3.12` called _20191205-SmartMDSD_Toolchain_3.12_VM_Ubuntu_16.04.ova_. If not directly visible, search in the `archived` folder.
+On this [website](https://web2.servicerobotik-ulm.de/files/virtual-machine/?C=M;O=D) (or see ref. [#2](https://wiki.servicerobotik-ulm.de/virtual-machine)), take the version `v.3.12` called _20191205-SmartMDSD_Toolchain_3.12_VM_Ubuntu_16.04.ova_. If not directly visible, search in the `archived` folder.
 
 ## 2. Importation the virtual machine appliance and configuration
 **Pre-requirement and information**
@@ -19,10 +19,10 @@ On this [website](https://web2.servicerobotik-ulm.de/files/virtual-machine/?C=M;
   * extend the VMs RAM or number of CPUs with reasonable values
   * (facultative and not tested) [install the guest additions](https://www.tecmint.com/install-virtualbox-guest-additions-in-ubuntu/) after launching the VM to enable copy&paste.
 
-* _Virtual machine image system information:_ 
+* _Virtual machine image system information:_
   * user name = smartsoft
   * (sudo) password = smartsoft
- 
+
 * _Never update Ubuntu_
   * If _Software Updater_ from Ubuntu popup, always choose `Remind Me Later`
 
@@ -31,7 +31,7 @@ On this [website](https://web2.servicerobotik-ulm.de/files/virtual-machine/?C=M;
 * Launch the Virtual Box software, then click on `File` > `Import Appliance`.
 * Select the folder icon, then find the `.ova` file downloaded above.
 * Click on `Next>`, then `Import`.
-* The virtual machine image (shortened VMi) is imported. 
+* The virtual machine image (shortened VMi) is imported.
 
 **Step 2:** Configuration
 * Select the VMi created in the Virtual Box software and click on `Settings`
@@ -47,4 +47,4 @@ On this [website](https://web2.servicerobotik-ulm.de/files/virtual-machine/?C=M;
 The settings are complete. Double-click on the VMi to start it.
 
 
-**Next step:** [Install Webots and clone repository](https://github.com/DavidMansolino/AROSYS/wiki/Install-Webots-and-clone-repository)
+**Next step:** [Install Webots and clone repository](Install-Webots-and-clone-repository)
