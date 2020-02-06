@@ -57,25 +57,25 @@ The code implementation is quite generic but requires adaptations for each case 
 
 * **`ComponentWebotsLidarCore.hh`** You can imitate the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/ComponentWebotsLidarCore.hh). It serves to declare a `mutex` variable which serve to block the modifications of variables accessible everywhere in the component. The second variable `webotsRobot` serves to connect to the Webots robot to access at all parameters, values and functions.
 
-* **`ComponentWebotsLidarCore.cc`** You can copy the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/ComponentWebotsLidarCore.cc) which starts after the message printed. This portion of code serves to check if a robot name is defined in order to connect to the right robot to the right controller when it creates the robot instance.
+* **`ComponentWebotsLidarCore.cc`** You can copy the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/ComponentWebotsLidarCore.cc) which starts after the message printed. This portion of code serves to check if a robot's name is defined in order to connect the right robot to the right controller when it creates the robot's instance.
 
-* **`LaserTask.hh`** You can have a look at the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/LaserTask.hh). It serves for :
-  * Include _communication objects_ headers and Webots headers
-  * Define some specific constant parameters
-  * Define private variables and functions which are used for Webots, communicate between ports and to do some threading
+* **`LaserTask.hh`** You can imitate the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/LaserTask.hh). It serves for :
+  * Include _communication objects_ headers and Webots headers.
+  * Define some specific constant parameters.
+  * Define private variables and functions which are used for Webots, communicate between ports and to do some threading.
   * Define public variables which are used through the execution of the program.
 
-* **`LaserTask.cc`** You can have a look at the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/LaserTask.cc). Some functions can be copied as it since they don't need to be modified : `constructor`, the `destructor`, `int activityName::on_exit()` and `void activityName::runStep(webots::Robot *robot)`.
+* **`LaserTask.cc`** You can have a look at the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/LaserTask.cc). Some functions can be copied as it since they don't need to be modified : the `constructor`, the `destructor`, `int activityName::on_exit()` and `void activityName::runStep(webots::Robot *robot)`.
 
-  * **int activityName::on_entry()** This function serves to configure the SmartSoft sensor's parameters using the Webots sensor's parameters because it is executed only at start. The part to modify according to the code mentionned above is in the `for` loop. Use the [Webots documentation](https://cyberbotics.com/doc/reference/index) of the sensors you implement such as the [Lidar's documentation](https://cyberbotics.com/doc/reference/lidar) which displays all the function available in parallel of the [SmartSoft documentation](http://servicerobotik-ulm.de/drupal/doxygen/components_commrep/group__commObjGroup.html).
+  * `int activityName::on_entry()` This function serves to configure the SmartSoft sensor's parameters using the Webots sensor's parameters because it is executed only at start. The part to modify according to the code mentionned above is in the `for` loop. Use the [Webots documentation](https://cyberbotics.com/doc/reference/index) of the sensors you implement such as the [Lidar's documentation](https://cyberbotics.com/doc/reference/lidar) which displays all the function available in parallel of the [SmartSoft documentation](http://servicerobotik-ulm.de/drupal/doxygen/components_commrep/group__commObjGroup.html).
 
-  * **int activityName::on_execute()** This function serves to execute the components tasks following this order :
-    * Wait until simulation step finished
-    * Get and update data from port(s)
-    * Check if transmission(s) worked
-    * Execute the task using the data received and compute command(s) or data
-    * Send out the results through port(s)
-    * Make a simulation step
+  * `int activityName::on_execute()` This function serves to execute the components tasks following this order :
+    * Wait until simulation step finished.
+    * Get and update data from port(s).
+    * Check if transmission(s) worked.
+    * Execute the task using the data received and compute command(s) or data.
+    * Send out the results through port(s).
+    * Make a simulation step.
 
 ***
 
