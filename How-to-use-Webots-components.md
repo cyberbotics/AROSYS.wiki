@@ -1,7 +1,7 @@
 # How to use Webots components ?
 
 ## In Systems
-If you want to replace the simulator in your system by [Webots](https://cyberbotics.com/) simulator, please start at **step 3**. Otherwise, the following instructions will explain how to create from scratch a system using Webots components to reproduce the `SystemLaserObstacleAvoidP3dxPlayerStageSimulator` which is presented in the following figure. It will also give you specific instructions that you have to follow for Webots components in order to make the simulation running at **step 3**.
+If you want to replace the simulator in your system by [Webots simulator](https://cyberbotics.com/), please start at **step 3**. Otherwise, the following instructions will explain how to create from scratch a system using Webots components to reproduce the `SystemLaserObstacleAvoidP3dxPlayerStageSimulator` which is presented in the following figure. It will also give you specific instructions that you have to follow for Webots components in order to make the simulation running.
 
 ![Reference system for the tutorial](images/ReferenceSystem.png)
 
@@ -15,7 +15,7 @@ This step is carried out just like any other system.
 * Select `File`>`New`>`System Project (Tier 3)`.
 * Choose a name for the system respecting the convention. Here type `SystemWebotsLaserObstacleAvoidP3dx` and click on `Next` button.
 * Choose to add some _SmartMDSD Model Types_. The default checked box are sufficient for this example, so click on `Next` button.
-* Include in the system the components you need. For a simulation using [Webots](https://cyberbotics.com/) simulator, you need at least `ComponentWebots`. Select also `ComponentWebotsPioneer3DX`, `ComponentWebotsLidar` and `ComponentLaserObstacleAvoid`. Don't worry if you miss a component, you can still add it after.
+* Include in the system the components you need. For a simulation using [Webots simulator](https://cyberbotics.com/), you need at least `ComponentWebots`. Select also `ComponentWebotsPioneer3DX`, `ComponentWebotsLidar` and `ComponentLaserObstacleAvoid`. Don't worry if you miss a component, you can still add it after.
 * Then, click on `Finish` button. The interface will change and open three tabs.
 
 ***
@@ -86,7 +86,7 @@ After having generated the code, folders will have been created in `smartsoft>sr
 
 * **`ComponentsWebotsLidar_data`** (or any sensor) is a bit tricky. As for robot's component, it will need a file called `robotName.txt` with inside the string of the name field of the secondary robot. Secondary robot is a robot node inside the primary robot (as a children). In this secondary robot, the robot's name has to be changed to `Lidar` or what you want but stay consistent with the component's name. Please look below at the code 1 which shows the world file of a system without `ComponentsWebotsLidar` and code 2 with it.
 
-* For each robot (primary and secondary), you have to select the `extern` controller in order that Webots let SmartSoft control the simulation.
+* For each robot (primary and secondary), you have to select the `extern` controller in order that [Webots simulator](https://cyberbotics.com/) lets SmartSoft control the simulation.
 
 **Code 1 : Without `ComponentsWebotsLidar`**  
 ```
@@ -164,6 +164,6 @@ Pioneer3dx { # Primary robot
 * When you have finished, switch back to the window with fuschia background and select `menu-stop`. It will disappear to close all the other windows. When it appears again, select `quit` and you will be allowed to close the last windows. If another console window is still open, close it as well.
 
 ## Congratulations!
-You just finished the tutorial ! If you want to explore more, you can follow the guideline on how to create [Webots](https://cyberbotics.com/) components available here : [How to create Webots components ?](https://github.com/DavidMansolino/AROSYS/wiki/Guideline-:-how-to-create-Webots-components-%3F)
+You just finished the tutorial ! If you want to explore more, you can follow the guideline on how to create [Webots](https://cyberbotics.com/) components available here : [How to create Webots components](How-to-create-Webots-components).
 
 For tutorials on how to create SmartMDSD component, system and more, please refer to the [technical Wiki](https://wiki.servicerobotik-ulm.de/tutorials:start) of [Service Robotics](http://www.servicerobotik-ulm.de/wpr/) from [Ulm University of Applied Sciences](https://studium.hs-ulm.de/en/Pages/Incomings.aspx).
