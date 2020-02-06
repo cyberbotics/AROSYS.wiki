@@ -39,6 +39,40 @@ This file is accessible from the _Project explorer_ on the left. Open the _model
 
 
 ### 2. Code implementation
+**Step 1:** Generate the code
+
+* Search for the component you created and select it.
+  * Make a right-click on it and select `Build Configurations > Clean All` and click on `OK` button.
+  * Make a right-click on it and select `Run Code-Generation`.
+  * Make a right-click on it and select `Build Configurations > Build Selected` and click on `OK` button.
+  * Normally it should build successfully since the code generated is the one from SmartSoft.
+
+**Step 2:** Implementation
+The code implementation is quite generic but requires adaptations for each case depending on the sensor being implemented. Some files are not modified at all, such as `CompHandler.*`, `SmartStateChangeHandler.*` and `startstop-hooks.sh`.
+
+* **`CMakeLists.txt`** You can copy all the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/CMakeLists.txt).
+
+* **`ComponentWebotsLidarCore.hh`** You can copy the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/ComponentWebotsLidarCore.hh) which starts at line 32 to 33. It serves to declare a `mutex` variable which serve to block the modifications of variables accessible everywhere in the component. The second variable `webotsRobot` serves to connect to the Webots robot to access at all parameters, values and functions.
+
+* **`ComponentWebotsLidarCore.cc`** You can copy the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/ComponentWebotsLidarCore.cc) which starts at line 24 to 45. This portion of code serves to check if a robot name is defined in order to connect to the right robot to the right controller when it creates the robot instance.
+
+* **`LaserTask.hh`** You can have a look at the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/LaserTask.hh). It serves for :
+  * Include communication objects headers and Webots headers
+  * Define some specific constant parameters
+  * Define private variables and functions which are used for Webots, communicate between ports and to do some threading
+  * Define public variables which are used through the execution of the program.
+
+* **`LaserTask.cc`** You can have a look at the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/LaserTask.cc). Some functions don't need to be modified such as the `constructor`, the `destructor`, `int activityName::on_exit()` and `void activityName::runStep(webots::Robot *robot)`.
+
+  * **int activityName::on_entry()** This function serves to configure the SmartSoft sensor's parameters using the Webots sensor's parameters because it is executed only at start. The part to modify according to the code mentionned above is in the `for` loop. Use the [Webots documentation](https://cyberbotics.com/doc/reference/index) of the sensors you implement such as the [Lidar's documentation](https://cyberbotics.com/doc/reference/lidar) which displays all the function available in parallel of the [SmartSoft documentation](http://servicerobotik-ulm.de/drupal/doxygen/components_commrep/group__commObjGroup.html).
+
+  * **int activityName::on_execute()** This function serves to execute the components tasks following this order :
+    * Wait until simulation step finished
+    * Get and update data from port(s)
+    * Check if transmission(s) worked
+    * Execute the task using the data received and compute command(s) or data
+    * Send out the results through port(s)
+    * Make a simulation step
 
 ***
 
