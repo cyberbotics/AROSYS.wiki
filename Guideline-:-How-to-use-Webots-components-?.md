@@ -1,7 +1,7 @@
-# Guideline - how to use Webots components
+# How to use Webots components ?
 
 ## In Systems
-If you want to replace the simulator in your system by Webots simulator, please start at **step 3**. Otherwise, the following instructions will explain how to create from scratch a system using Webots components to reproduce the `SystemLaserObstacleAvoidP3dxPlayerStageSimulator` which is presented in the following figure. It will also give you specific instructions that you have to follow for Webots components in order to make the simulation running.
+If you want to replace the simulator in your system by [Webots](https://cyberbotics.com/) simulator, please start at **step 3**. Otherwise, the following instructions will explain how to create from scratch a system using Webots components to reproduce the `SystemLaserObstacleAvoidP3dxPlayerStageSimulator` which is presented in the following figure. It will also give you specific instructions that you have to follow for Webots components in order to make the simulation running.
 
 ![Reference system for the tutorial](images/ReferenceSystem.png)
 
@@ -14,7 +14,7 @@ This step is carried out just like any other system.
 * Select `File`>`New`>`System Project (Tier 3)`.
 * Choose a name for the system respecting the convention. Here type `SystemWebotsLaserObstacleAvoidP3dx` and click on `Next` button.
 * Choose to add some _SmartMDSD Model Types_. The default checked box are sufficient for this example, so click on `Next` button.
-* Include in the system the components you need. For a simulation using Webots simulator, you need at least `ComponentWebots`. Select also `ComponentWebotsPioneer3DX`, `ComponentWebotsLidar` and `ComponentLaserObstacleAvoid`. Don't worry if you miss a component, you can still add it after.
+* Include in the system the components you need. For a simulation using [Webots](https://cyberbotics.com/) simulator, you need at least `ComponentWebots`. Select also `ComponentWebotsPioneer3DX`, `ComponentWebotsLidar` and `ComponentLaserObstacleAvoid`. Don't worry if you miss a component, you can still add it after.
 * Then, click on `Finish` button. The interface will change and open three tabs.
 
 ***
