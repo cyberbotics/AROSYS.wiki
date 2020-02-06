@@ -47,8 +47,8 @@ The last configuration to do is to add the path to [Webots](https://cyberbotics.
 ## Congratulations!
 You just finished the tutorial to use `SmartMDSD Toolchain v3.12` with the [Webots simulator](https://cyberbotics.com/). You can now used others worlds with others robots and others controllers.
 
-For tutorial on how to use Webots components, please refer to the guideline [How to use Webots components](How-to-use-Webots-components).
+If you want to follow a tutorial showing how to use Webots components when creating a system from scratch, you can follow the guideline [How to use Webots components](How-to-use-Webots-components).
 
-For tutorial on how to create Webots components, please refer to the guideline [How to create Webots components](How-to-create-Webots-components).
+If you wish to contribute to the development of a new Webots component, you can follow the guideline [How to create Webots components](How-to-create-Webots-components).
 
 For tutorials on how to create SmartMDSD component, system and more, please refer to the [technical Wiki](https://wiki.servicerobotik-ulm.de/tutorials:start) of [Service Robotics](http://www.servicerobotik-ulm.de/wpr/) from [Ulm University of Applied Sciences](https://studium.hs-ulm.de/en/Pages/Incomings.aspx).
