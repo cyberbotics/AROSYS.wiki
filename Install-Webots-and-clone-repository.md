@@ -1,6 +1,6 @@
 Welcome to this section which presents the steps to install the [Webots simulator](https://cyberbotics.com/) and how to clone the [AROSYS repository](https://github.com/DavidMansolino/AROSYS.git) from Github.
 
-**Previous step:** [Install Virtual Box Software and import image](https://github.com/DavidMansolino/AROSYS/wiki/Install-Virtual-Box-Software-and-import-image)
+**Previous step:** [Install Virtual Box Software and import image](Install-Virtual-Box-Software-and-import-image)
 
 ## 1. Launch the Virtual Machine image
 * Double-click on the Virtual Machine image (VMi) in Virtual Box software to start it.
@@ -34,4 +34,4 @@ Welcome to this section which presents the steps to install the [Webots simulato
 
 The installation of [Webots](https://cyberbotics.com/) and the copy of the [AROSYS repository](https://github.com/DavidMansolino/AROSYS.git) are complete.
 
-**Next step:** [Usage of SmartsoftMDSD Toolchain](https://github.com/DavidMansolino/AROSYS/wiki/Usage-of-SmartsoftMDSD-Toolchain)
+**Next step:** [Usage of SmartsoftMDSD Toolchain](Usage-of-SmartsoftMDSD-Toolchain)

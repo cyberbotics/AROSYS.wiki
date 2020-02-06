@@ -7,7 +7,7 @@ The steps to achieved this will be detailed according to the following plan:
 2. [Install Webots and clone repository](Install-Webots-and-clone-repository)
 3. [Usage of SmartsoftMDSD Toolchain](Usage-of-SmartsoftMDSD-Toolchain)
 
-> **Note** : These tutorials above are based on the information found in the wiki of the [Service Robotics Research Center (SRRC)](http://www.servicerobotik-ulm.de/drupal/) at [Ulm University of Applied Sciences](https://studium.hs-ulm.de/en/) (ref. [#1](https://wiki.servicerobotik-ulm.de/tutorials:launching-vm-and-toolchain:start),
+> **Note** : These tutorials above are based on the information found in the wiki of the [Service Robotics Research Center (SRRC)](http://www.servicerobotik-ulm.de/drupal/) at [Ulm University of Applied Sciences](https://studium.hs-ulm.de/en/Pages/Incomings.aspx) (ref. [#1](https://wiki.servicerobotik-ulm.de/tutorials:launching-vm-and-toolchain:start),
 [#2](https://wiki.servicerobotik-ulm.de/virtual-machine) and
 [#3](https://wiki.servicerobotik-ulm.de/tutorials:vm-welcome)).
 

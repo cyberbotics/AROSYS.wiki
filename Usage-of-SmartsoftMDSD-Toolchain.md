@@ -1,6 +1,6 @@
-Welcome to this section which presents the steps to import components/system in the [SmartsoftMDSD Toolchain](https://wiki.servicerobotik-ulm.de/smartmdsd-toolchain:start) software and how to deploy a system.
+Welcome to this section which presents the steps to import components/systems in the [SmartsoftMDSD Toolchain](https://wiki.servicerobotik-ulm.de/smartmdsd-toolchain:start) software and how to deploy a system.
 
-**Previous step:** [Install Webots and clone repository](https://github.com/DavidMansolino/AROSYS/wiki/Install-Webots-and-clone-repository)
+**Previous step:** [Install Webots and clone repository](Install-Webots-and-clone-repository)
 
 ## 1. Import the components and system cloned
 * Open `SmartMDSD Toolchain v3.12`.
@@ -45,10 +45,10 @@ The last configuration to do is to add the path to [Webots](https://cyberbotics.
 * When you have finished, switch back to the window with fuschia background and select `menu-stop`. It will disappear to close all the other windows. When it appears again, select `quit` and you will be allowed to close the last windows. If another console window is still open, close it as well.
 
 ## Congratulations!
-You just finished the tutorial to use `SmartMDSD Toolchain v3.12` with the [Webots Simulator](https://cyberbotics.com/) simulator. You can now used others worlds with others robots and others controllers.
+You just finished the tutorial to use `SmartMDSD Toolchain v3.12` with the [Webots simulator](https://cyberbotics.com/). You can now used others worlds with others robots and others controllers.
 
-For tutorial on how to use [Webots](https://cyberbotics.com/) components, please refer to the [Guideline : how to use Webots components](https://github.com/DavidMansolino/AROSYS/wiki/Guideline-:-How-to-use-Webots-components-%3F).
+For tutorial on how to use Webots components, please refer to the guideline [How to use Webots components](How-to-use-Webots-components).
 
-For tutorial on how to create [Webots](https://cyberbotics.com/) components, please refer to the [Guideline : how to create Webots components](https://github.com/DavidMansolino/AROSYS/wiki/Guideline-:-how-to-create-Webots-components-%3F).
+For tutorial on how to create Webots components, please refer to the guideline [How to create Webots components](How-to-create-Webots-components).
 
 For tutorials on how to create SmartMDSD component, system and more, please refer to the [technical Wiki](https://wiki.servicerobotik-ulm.de/tutorials:start) of [Service Robotics](http://www.servicerobotik-ulm.de/wpr/) from [Ulm University of Applied Sciences](https://studium.hs-ulm.de/en/Pages/Incomings.aspx).
