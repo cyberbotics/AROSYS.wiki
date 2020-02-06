@@ -72,6 +72,7 @@ Continue with the last tab. This file is accessible from the _Project explorer_ 
   * Make a right-click on it and select `Build Configurations > Clean All` and click on `OK` button.
   * Make a right-click on it and select `Run Code-Generation`.
   * Make a right-click on it and select `Build Configurations > Build Selected` and click on `OK` button.
+  * If you encounter a build error, please delete the following folder : `opcua-backend`, `smartsoft/build` and `smartsoft/src-gen`. Then, make again the two previous steps.
 
 **Configure Webots parameters**
 
