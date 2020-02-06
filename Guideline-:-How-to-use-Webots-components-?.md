@@ -164,6 +164,6 @@ Pioneer3dx { # Primary robot
 * When you have finished, switch back to the window with fuschia background and select `menu-stop`. It will disappear to close all the other windows. When it appears again, select `quit` and you will be allowed to close the last windows. If another console window is still open, close it as well.
 
 ## Congratulations!
-You just finished the tutorial ! If you want to explore more, you can follow the tutorial on how to create [Webots](https://cyberbotics.com/) components available here : [Guideline : how to create Webots components](https://github.com/DavidMansolino/AROSYS/wiki/Guideline-:-how-to-create-Webots-components-%3F).
+You just finished the tutorial ! If you want to explore more, you can follow the guideline on how to create [Webots](https://cyberbotics.com/) components available here : [How to create Webots components ?](https://github.com/DavidMansolino/AROSYS/wiki/Guideline-:-how-to-create-Webots-components-%3F).
 
 For tutorials on how to create SmartMDSD component, system and more, please refer to the [technical Wiki](https://wiki.servicerobotik-ulm.de/tutorials:start) of [Service Robotics](http://www.servicerobotik-ulm.de/wpr/) from [Ulm University of Applied Sciences](https://studium.hs-ulm.de/en/Pages/Incomings.aspx).
