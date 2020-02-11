@@ -1,4 +1,4 @@
-Welcome to this section which presents the steps to install the [Webots simulator](https://cyberbotics.com/) and how to clone the [AROSYS repository](https://github.com/DavidMansolino/AROSYS.git) from Github.
+Welcome to this section which presents the steps to install the [Webots simulator](https://cyberbotics.com/) and how to clone the [AROSYS repository](https://github.com/cyberbotics/AROSYS.git) from Github.
 
 **Previous step:** [Install Virtual Box Software and import image](Install-Virtual-Box-Software-and-import-image)
 
@@ -20,7 +20,7 @@ Welcome to this section which presents the steps to install the [Webots simulato
 
 ## 2. Clone the Repository
 * From the terminal go in the `repos` folder of Smartsoft: `cd /home/smartsoft/SOFTWARE/smartsoft/repos/`
-* Then, clone the repository: `git clone https://github.com/DavidMansolino/AROSYS.git`
+* Then, clone the repository: `git clone https://github.com/cyberbotics/AROSYS.git`
 
 ## 3. Verify/Configure WEBOTS_HOME
 The last configuration to do is to add the path to [Webots](https://cyberbotics.com/) in your profile session.
