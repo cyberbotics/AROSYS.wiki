@@ -19,8 +19,8 @@ Welcome to this section which presents the steps to install the [Webots simulato
 * Finally, can close the [Webots](https://cyberbotics.com/) software.
 
 ## 2. Clone the repository
-* Return in the terminal and go in the `repos` folder of Smartsoft: `cd /home/smartsoft/SOFTWARE/smartsoft/repos/`
-* Clone the repository: `git clone https://github.com/DavidMansolino/AROSYS.git`
+* From the terminal go in the `repos` folder of Smartsoft: `cd /home/smartsoft/SOFTWARE/smartsoft/repos/`
+* Then, clone the repository: `git clone https://github.com/DavidMansolino/AROSYS.git`
 
 The installation of [Webots](https://cyberbotics.com/) and the copy of the [AROSYS repository](https://github.com/DavidMansolino/AROSYS.git) are complete.
 
