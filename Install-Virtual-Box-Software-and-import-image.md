@@ -46,5 +46,13 @@ On this [website](https://web2.servicerobotik-ulm.de/files/virtual-machine/?C=M;
 
 The settings are complete. Double-click on the VMi to start it.
 
+## 3. Launch the Virtual Machine image
+* Double-click on the Virtual Machine image (VMi) in Virtual Box software to start it.
+* Close the internet page.
+* (Facultative) Change the keyboard entry settings using the icon `DE` on the top right of the Ubuntu desktop.
+* Launch `SmartMDSD Toolchain v3.12`.
+* Check the box _Use this as the default and do not ask again_, then click on `Launch` button.
+* Normally with this VMi you have nothing more to do. Before you should have to import some repository (see ref. [#3](https://wiki.servicerobotik-ulm.de/tutorials:vm-welcome)).
+* Close `SmartMDSD Toolchain v3.12`.
 
 **Next step:** [Install Webots and clone repository](Install-Webots-and-clone-repository)
