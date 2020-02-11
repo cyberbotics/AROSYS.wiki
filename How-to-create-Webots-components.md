@@ -53,19 +53,19 @@ Search for the component you created and select it.
 
 The code implementation is quite generic but requires adaptations for each case depending on the sensor being implemented. Some files are not modified at all, such as `CompHandler.*`, `SmartStateChangeHandler.*` and `startstop-hooks.sh`.
 
-* **`CMakeLists.txt`** You can copy all the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/CMakeLists.txt).
+* **`CMakeLists.txt`** You can copy all the code from [here](https://github.com/cyberbotics/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/CMakeLists.txt).
 
-* **`ComponentWebotsLidarCore.hh`** You can imitate the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/ComponentWebotsLidarCore.hh). It serves to declare a `mutex` variable which serve to block the modifications of variables accessible everywhere in the component. The second variable `webotsRobot` serves to connect to the Webots robot to access at all parameters, values and functions.
+* **`ComponentWebotsLidarCore.hh`** You can imitate the code from [here](https://github.com/cyberbotics/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/ComponentWebotsLidarCore.hh). It serves to declare a `mutex` variable which serve to block the modifications of variables accessible everywhere in the component. The second variable `webotsRobot` serves to connect to the Webots robot to access at all parameters, values and functions.
 
-* **`ComponentWebotsLidarCore.cc`** You can copy the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/ComponentWebotsLidarCore.cc) which starts after the message printed. This portion of code serves to check if a robot's name is defined in order to connect the right robot to the right controller when it creates the robot's instance.
+* **`ComponentWebotsLidarCore.cc`** You can copy the code from [here](https://github.com/cyberbotics/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/ComponentWebotsLidarCore.cc) which starts after the message printed. This portion of code serves to check if a robot's name is defined in order to connect the right robot to the right controller when it creates the robot's instance.
 
-* **`LaserTask.hh`** You can imitate the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/LaserTask.hh). It serves for :
+* **`LaserTask.hh`** You can imitate the code from [here](https://github.com/cyberbotics/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/LaserTask.hh). It serves for :
   * Include _communication objects_ headers and Webots headers.
   * Define some specific constant parameters.
   * Define private variables and functions which are used for Webots, communicate between ports and to do some threading.
   * Define public variables which are used througsh the execution of the program.
 
-* **`LaserTask.cc`** You can have a look at the code from [here](https://github.com/DavidMansolino/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/LaserTask.cc). Some functions can be copied as it since they don't need to be modified : the `constructor`, the `destructor`, `int activityName::on_exit()` and `void activityName::runStep(webots::Robot *robot)`.
+* **`LaserTask.cc`** You can have a look at the code from [here](https://github.com/cyberbotics/AROSYS/blob/master/ComponentWebotsLidar/smartsoft/src/LaserTask.cc). Some functions can be copied as it since they don't need to be modified : the `constructor`, the `destructor`, `int activityName::on_exit()` and `void activityName::runStep(webots::Robot *robot)`.
 
   * `int activityName::on_entry()` This function serves to configure the SmartSoft sensor's parameters using the Webots sensor's parameters because it is executed only at start. The part to modify according to the code mentionned above is in the `for` loop. Use the [Webots documentation](https://cyberbotics.com/doc/reference/index) of the sensors you implement such as the [Lidar's documentation](https://cyberbotics.com/doc/reference/lidar) which displays all the function available in parallel of the [SmartSoft documentation](http://servicerobotik-ulm.de/drupal/doxygen/components_commrep/group__commObjGroup.html).
 
