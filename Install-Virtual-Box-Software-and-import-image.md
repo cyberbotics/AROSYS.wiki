@@ -33,7 +33,7 @@ On this [website](https://web2.servicerobotik-ulm.de/files/virtual-machine/?C=M;
 * Click on `Next>`, then `Import`.
 * The virtual machine image (shortened VMi) is imported.
 
-**Step 2:** Configuration
+**Step 2:** Configuration [optional]
 * Select the VMi created in the Virtual Box software and click on `Settings`
 * In tab `System` under `Motherboard`, move the cursor of `Base Memory` on the right to be just before the warning message _Invalid settings detected_ in the bottom part of the windows.
 * In tab `System` under `Processor`, move the cursor of `Processor(s)` on the right to be just before the warning message _Invalid settings detected_ in the bottom part of the windows.
