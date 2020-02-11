@@ -52,7 +52,7 @@ The settings are complete. Double-click on the VMi to start it.
 * (Facultative) Change the keyboard entry settings using the icon `DE` on the top right of the Ubuntu desktop.
 * Launch `SmartMDSD Toolchain v3.12`.
 * Check the box _Use this as the default and do not ask again_, then click on `Launch` button.
-* Normally with this VMi you have nothing more to do. Before you should have to import some repository (see ref. [#3](https://wiki.servicerobotik-ulm.de/tutorials:vm-welcome)).
+* If some repositories are missing, you can simply [import them](https://wiki.servicerobotik-ulm.de/tutorials:vm-welcome).
 * Close `SmartMDSD Toolchain v3.12`.
 
 **Next step:** [Install Webots and clone repository](Install-Webots-and-clone-repository)
