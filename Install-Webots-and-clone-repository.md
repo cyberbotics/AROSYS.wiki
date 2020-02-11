@@ -2,7 +2,7 @@ Welcome to this section which presents the steps to install the [Webots simulato
 
 **Previous step:** [Install Virtual Box Software and import image](Install-Virtual-Box-Software-and-import-image)
 
-## 1. Install Webots software
+## 1. Install the Webots Software
 **Step 1:** Install
 * Open internet, go on the [Webots website](https://cyberbotics.com/#download) to download the latest Linux archive version.
 * Extract the archive (right-click and `Extract here` or use `tar -xvjf file.tar.b2z`)
@@ -18,12 +18,11 @@ Welcome to this section which presents the steps to install the [Webots simulato
 * You can follow the _Webots Guided Tour_ to discover [Webots features](https://cyberbotics.com/#features) through examples.
 * Finally, can close the [Webots](https://cyberbotics.com/) software.
 
-## 2. Clone the repository
+## 2. Clone the Repository
 * From the terminal go in the `repos` folder of Smartsoft: `cd /home/smartsoft/SOFTWARE/smartsoft/repos/`
 * Then, clone the repository: `git clone https://github.com/DavidMansolino/AROSYS.git`
 
-
-## 3. Verify/configure WEBOTS_HOME
+## 3. Verify/Configure WEBOTS_HOME
 The last configuration to do is to add the path to [Webots](https://cyberbotics.com/) in your profile session.
 * Open a terminal.
 * Modify the command if you changed the location of [Webots](https://cyberbotics.com/) installation folder otherwise this should be used: `echo -e "export WEBOTS_HOME=/home/smartsoft/SOFTWARE/webots" >> ~/.profile`
