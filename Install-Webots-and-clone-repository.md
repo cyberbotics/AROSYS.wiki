@@ -9,7 +9,7 @@ Welcome to this section which presents the steps to install the [Webots simulato
 * Move the `webots` folder into `/home/smartsoft/SOFTWARE/`
 * Delete the archive to save space on the VM.
 
-**Step 2:** Launch
+**Step 2:** Try Webots [optional]
 * Open a terminal and go in the `webots` folder: `cd /home/smartsoft/SOFTWARE/webots`
 * Launch [Webots](https://cyberbotics.com/) software: `./webots`
 * Select your layout configuration between the three possibilities.
