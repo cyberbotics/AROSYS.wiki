@@ -76,7 +76,3 @@ The code implementation is quite generic but requires adaptations for each case 
     * Execute the task using the data received and compute command(s) or data.
     * Send out the results through port(s).
     * Make a simulation step.
-
-***
-
-### ComponentWebotsRobot
