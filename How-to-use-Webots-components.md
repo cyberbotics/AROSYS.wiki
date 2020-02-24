@@ -42,6 +42,7 @@ Continue with the middle tab. This file is accessible from the _Project explorer
 * If you miss some components when creating the system, click on `ImportComponents` and drag it into the window. Then, check the components needed and click on `OK` button.
 * Click on `ComponentInstance` and drag it into the window. Select all the component that you need for your system. For this tutorial, select all of them and then, arrange their position and shape.
 * Click on `Connection` and relies components together with respect to the service used. The results is shown in the next figure.
+* Optional : You can change the component name using the _Properties_ tab. It is necessary when you have two instances of the same components.
 * Save the file.
 
 ![Component architecture result](images/CompArchitecture.png)
