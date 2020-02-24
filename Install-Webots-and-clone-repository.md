@@ -28,4 +28,11 @@ The last configuration to do is to add the path to [Webots](https://cyberbotics.
 * Modify the command if you changed the location of [Webots](https://cyberbotics.com/) installation folder otherwise this should be used: `echo -e "export WEBOTS_HOME=/home/smartsoft/SOFTWARE/webots" >> ~/.profile`
 * Restart the Virtual Machine image to apply the modification.
 
+## 4. Install Dependencies
+
+The Webots components are using the JSON file format for configuration. Therefore, they rely on `libjsoncpp`, it can easily be installed with this command:
+```
+sudo apt install libjsoncpp-dev
+```
+
 **Next step:** [Usage of SmartsoftMDSD Toolchain](Usage-of-SmartsoftMDSD-Toolchain)
