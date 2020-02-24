@@ -15,7 +15,7 @@ This step is carried out just like any other system.
 * Select `File`>`New`>`System Project (Tier 3)`.
 * Choose a name for the system respecting the convention. Here type `SystemWebotsLaserObstacleAvoidP3dx` and click on `Next` button.
 * Choose to add some _SmartMDSD Model Types_. The default checked box are sufficient for this example, so click on `Next` button.
-* Include in the system the components you need. For a simulation using [Webots simulator](https://cyberbotics.com/), you need at least `ComponentWebots`. Select also `ComponentWebotsPioneer3DX`, `ComponentWebotsLidar` and `ComponentLaserObstacleAvoid`. Don't worry if you miss a component, you can still add it after.
+* Include in the system the components you need. For a simulation using [Webots simulator](https://cyberbotics.com/), you need at least `ComponentWebots`. Select also `ComponentWebotsRobot`, `ComponentWebotsLidar` and `ComponentLaserObstacleAvoid`. Don't worry if you miss a component, you can still add it after.
 * Then, click on `Finish` button. The interface will change and open three tabs.
 
 ***
@@ -83,9 +83,9 @@ After having generated the code, folders have been created in `smartsoft>src`, o
   * Textures have to be in the folder `textures` such as `ComponentWebots_data/worlds/textures/grass.jpg`.
   * You can place several worlds in the `worlds` folder but only the one called `world.wbt` will be used.
 
-* **`ComponentsWebotsPioneer3DX_data`** (or any robot) needs a file called `robotName.txt` with inside the string of the name field of the robot. For this example, if you look at the [Pioneer 3-DX PROTO](https://cyberbotics.com/doc/guide/pioneer-3dx#pioneer3dx-proto) from Webots, you will find the name `Pioneer 3-DX`. For the following instruction, this robot will be the primary robot.
+* **`ComponentsWebotsRobot_data`** needs a file called `configuration.json` with inside the string of the name field of the robot. For this example, if you look at the [Pioneer 3-DX PROTO](https://cyberbotics.com/doc/guide/pioneer-3dx#pioneer3dx-proto) from Webots, you will find the name `Pioneer 3-DX`. For the following instruction, this robot will be the primary robot. Then, you have to specify the wheels configurations and their respective coefficients. You can find these information on the [README](https://github.com/cyberbotics/AROSYS) page.
 
-* **`ComponentsWebotsLidar_data`** (or any sensor) is a bit tricky. As for the robot's component, it will need a file called `robotName.txt` with inside the string of the name field of the secondary robot. A secondary robot is a robot node inside the primary robot (as a child). In this secondary robot, the robot's name has to be changed to `Lidar` or what you want but stay consistent with the component's name. Please look below at code 1 which shows the world file of a system without `ComponentsWebotsLidar` and code 2 with it.
+* **`ComponentsWebotsLidar_data`** (or any sensor) is a bit tricky. As for the robot's component, it will need a file called `configuration.json` with inside the string of the name field of the secondary robot. A secondary robot is a robot node inside the primary robot (as a child). In this secondary robot, the robot's name has to be changed to `Lidar` or what you want but stay consistent with the component's name. Please look below at code 1 which shows the world file of a system without `ComponentsWebotsLidar` and code 2 with it.
 
 * For each robot (primary and secondary), you have to attribute the `extern` controller (in Webots) in order that [Webots simulator](https://cyberbotics.com/) lets SmartSoft control the simulation.
 
